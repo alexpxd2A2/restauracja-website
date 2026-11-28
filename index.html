@@ -75,43 +75,26 @@
 
     <section class="menu-section section" id="menu">
       <div class="section-top reveal">
-        <div><p class="eyebrow"><span class="eyebrow-line"></span> 02 / SMAKI MORI</p><h2>Wybierz coś<br><em>dla siebie.</em></h2></div>
-        <p>Od lekkich początków po konkretne dania. Sprawdź przykładowe propozycje z naszego menu.</p>
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 02 / PEŁNE MENU</p><h2>Wszystkie<br><em>smaki Azji.</em></h2></div>
+        <p>Pełny wykaz dań, wariantów i cen przeniesiony z menu Thai Curry Asian Flavors. Wybierz kategorię albo wyszukaj konkretną pozycję.</p>
       </div>
-      <div class="menu-tabs reveal" role="group" aria-label="Filtruj menu">
-        <button class="menu-tab is-active" type="button" data-filter="all" aria-pressed="true">Wszystko</button>
-        <button class="menu-tab" type="button" data-filter="starters" aria-pressed="false">Na początek</button>
-        <button class="menu-tab" type="button" data-filter="wok" aria-pressed="false">Wok & curry</button>
-        <button class="menu-tab" type="button" data-filter="grill" aria-pressed="false">Z grilla</button>
+      <div class="menu-browser reveal">
+        <div class="menu-tools">
+          <label class="menu-search"><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Szukaj dania lub składnika…" autocomplete="off"><kbd>/</kbd></label>
+          <div class="menu-count" id="menu-count" aria-live="polite"></div>
+        </div>
+        <div class="menu-tabs" role="group" aria-label="Kategorie menu">
+          <button class="menu-tab is-active" type="button" data-filter="all" aria-pressed="true">Całe menu</button>
+          <button class="menu-tab" type="button" data-filter="starters" aria-pressed="false">Przystawki</button>
+          <button class="menu-tab" type="button" data-filter="soups" aria-pressed="false">Zupy i ramen</button>
+          <button class="menu-tab" type="button" data-filter="mains" aria-pressed="false">Dania główne</button>
+          <button class="menu-tab" type="button" data-filter="wok" aria-pressed="false">Własny wok</button>
+          <button class="menu-tab" type="button" data-filter="drinks" aria-pressed="false">Napoje</button>
+        </div>
+        <div class="menu-catalog" id="menu-catalog"></div>
+        <p class="menu-disclaimer">Ceny przepisano z publicznego menu źródłowego. W dwóch miejscach strona nie przypisuje ceny jednoznacznie do dania albo w ogóle jej nie pokazuje — takie przypadki oznaczono w opisie. Ceny i dostępność warto potwierdzić w restauracji.</p>
+        <p class="menu-source">Źródło: <a href="https://www.thaicurryasianflavors.com/" target="_blank" rel="noopener noreferrer">Thai Curry Asian Flavors (Wola)</a></p>
       </div>
-      <div class="dishes-grid">
-        <article class="dish-card reveal" data-category="starters">
-          <div class="dish-image"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=85" alt="Azjatyckie pierożki"><span class="dish-index">01</span></div>
-          <div class="dish-info"><div><h3>Chrupiące pierożki</h3><p>Delikatne ciasto, aromatyczny farsz, sos domowy.</p></div><b>28 zł</b></div><span class="dish-category">NA POCZĄTEK</span>
-        </article>
-        <article class="dish-card reveal" data-category="wok">
-          <div class="dish-image"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85" alt="Makaron smażony z warzywami"><span class="dish-index">02</span></div>
-          <div class="dish-info"><div><h3>Wok pełen smaku</h3><p>Makaron, chrupiące warzywa, zioła i sos.</p></div><b>38 zł</b></div><span class="dish-category">WOK</span>
-        </article>
-        <article class="dish-card reveal" data-category="wok">
-          <div class="dish-image"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=85" alt="Miska curry"><span class="dish-index">03</span></div>
-          <div class="dish-info"><div><h3>Kremowe curry</h3><p>Aromatyczny sos, ryż jaśminowy, świeże dodatki.</p></div><b>42 zł</b></div><span class="dish-category">CURRY</span>
-        </article>
-        <article class="dish-card reveal" data-category="starters">
-          <div class="dish-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Azjatycka zupa"><span class="dish-index">04</span></div>
-          <div class="dish-info"><div><h3>Zupa dnia</h3><p>Rozgrzewający bulion, świeże zioła i dodatki.</p></div><b>26 zł</b></div><span class="dish-category">NA POCZĄTEK</span>
-        </article>
-        <article class="dish-card reveal" data-category="grill">
-          <div class="dish-image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Grillowane mięso z dodatkami"><span class="dish-index">05</span></div>
-          <div class="dish-info"><div><h3>Grillowany specjał</h3><p>Marynata, ogień i dodatki szefa kuchni.</p></div><b>46 zł</b></div><span class="dish-category">Z GRILLA</span>
-        </article>
-        <article class="dish-card reveal" data-category="grill">
-          <div class="dish-image"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=85" alt="Danie z grilla"><span class="dish-index">06</span></div>
-          <div class="dish-info"><div><h3>Mix z grilla</h3><p>Kompozycja smaków z lekkimi dodatkami.</p></div><b>52 zł</b></div><span class="dish-category">Z GRILLA</span>
-        </article>
-      </div>
-      <p class="menu-disclaimer">Menu i ceny w tej wersji są przykładowe. Przed publikacją wpisz aktualne dania, ceny i informacje o alergenach.</p>
-      <div class="center-action"><a class="button button-dark" href="#kontakt">Zapytaj o pełne menu <span>↗</span></a></div>
     </section>
 
     <section class="special" id="specjaly">
@@ -213,6 +196,7 @@
   </footer>
 
   <div class="mobile-bookbar"><a href="tel:+48000000000"><span>Rezerwacja telefoniczna</span><b>Zadzwoń ↗</b></a></div>
+  <script src="menu-data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
