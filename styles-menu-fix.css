@@ -91,3 +91,37 @@
   #menu .menu-catalog{columns:1!important}
   #menu .menu-panel{margin-bottom:12px!important}
 }
+
+/* Final layout: normal flex columns, not CSS multicol masonry */
+#menu .menu-catalog{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  align-items:start!important;
+  gap:15px!important;
+  columns:initial!important;
+  column-count:initial!important;
+}
+#menu .menu-column{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  gap:15px!important;
+  min-width:0!important;
+}
+#menu .menu-panel{
+  display:block!important;
+  width:100%!important;
+  position:relative!important;
+  margin:0!important;
+  break-inside:initial!important;
+  opacity:1!important;
+  visibility:visible!important;
+  transform:none!important;
+  filter:none!important;
+  clip-path:none!important;
+  animation:none!important;
+}
+@media(max-width:760px){
+ #menu .menu-catalog{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+ #menu .menu-column{gap:12px!important}
+}
