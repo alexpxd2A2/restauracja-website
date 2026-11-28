@@ -1,65 +1,20 @@
 <!doctype html>
 <html lang="pl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11110f">
-  <meta name="description" content="Restauracja. Poznaj nasze menu, specjały i zarezerwuj stolik.">
-  <title>Restauracja — Smak, który zostaje</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10100f">
+<meta name="description" content="Restauracja — azjatycka uczta zaczyna się tutaj.">
+<title>RESTAURACJA — Azjatycka uczta zaczyna się tu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="topline"><span class="ticker-track"><span>ŚWIEŻE SKŁADNIKI</span><span>•</span><span>AZJATYCKA KUCHNIA</span><span>•</span><span>WYJĄTKOWY SMAK</span></div>
-  <header class="header">
-    <a class="logo" href="#start" aria-label="Strona główna"><span class="brand-word">RESTAURACJA</span></a>
-    <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav">
-      <a href="#o-nas">O NAS</a><a href="#menu">MENU</a><a href="#specjaly">SPECJAŁY</a><a href="#kontakt">KONTAKT</a>
-      <a class="nav-cta" href="tel:+12345678910">ZAREZERWUJ STOLIK <b>↗</b></a>
-    </nav>
-  </header>
-  <main>
-    <section class="hero" id="start" data-parallax>
-      <div class="hero-shade"></div>
-      <div class="hero-content" data-reveal>
-        <p class="eyebrow"><span></span> SMAKI AZJI W NOWYM WYDANIU</p>
-        <h1>Więcej niż<br><em>dobry smak.</em></h1>
-        <p class="hero-copy">Miejsce, w którym spotykają się aromaty Azji, świeże składniki i pasja do gotowania.</p>
-        <div class="hero-actions"><a class="button button-orange" href="#menu">POZNAJ NASZE MENU <span>↗</span></a><a class="text-link" href="#o-nas">Odkryj naszą historię <span>↓</span></a></div>
-      </div>
-      <div class="hero-note"><span>01 / 04</span><span>ASIAN FOOD · GOOD MOOD</span></div>
-      <div class="vertical-word">TASTE THE DIFFERENCE</div>
-    </section>
-    <section class="intro section" id="o-nas">
-      <div class="intro-image"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1100&q=85" alt="Przytulne wnętrze restauracji"><span class="image-stamp">GOOD<br>FOOD<br>GOOD<br>MOOD</span></div>
-      <div class="intro-copy" data-reveal><p class="eyebrow dark"><span></span> POZNAJ NAS</p><h2>Pasja, którą<br>czuć w każdym <em>kęsie.</em></h2><p>Wierzymy, że najlepsze spotkania zaczynają się przy wspólnym stole. Łączymy inspiracje kuchnią azjatycką z dbałością o jakość składników i każdy detal na talerzu.</p><p>Wpadnij na szybki lunch, spokojną kolację albo spotkanie z bliskimi. Zadbamy o resztę.</p><a class="under-link" href="#kontakt">ODWIEDŹ NAS <span>↗</span></a></div>
-    </section>
-    <section class="menu-section section" id="menu">
-      <div class="section-heading" data-reveal><div><p class="eyebrow"><span></span> COŚ DOBREGO DLA CIEBIE</p><h2>Nasze <em>menu.</em></h2></div><p>Wyraziste smaki, świeże produkty<br>i dania przygotowywane z sercem.</p></div>
-      <div class="menu-tabs" role="tablist" aria-label="Kategorie menu">
-        <button class="tab active" data-category="wszystko" role="tab" aria-selected="true">WSZYSTKO</button><button class="tab" data-category="przystawki" role="tab" aria-selected="false">PRZYSTAWKI</button><button class="tab" data-category="zupy" role="tab" aria-selected="false">ZUPY</button><button class="tab" data-category="dania" role="tab" aria-selected="false">DANIA GŁÓWNE</button>
-      </div>
-      <div class="dishes">
-        <article class="dish" data-type="przystawki"><div class="dish-number">01</div><div><h3>Spring rolls</h3><p>Chrupiące sajgonki z warzywami, świeżymi ziołami i sosem.</p></div><span class="price">— zł</span></article>
-        <article class="dish" data-type="zupy"><div class="dish-number">02</div><div><h3>Tom Yum</h3><p>Aromatyczna, lekko pikantna zupa z trawą cytrynową i limonką.</p></div><span class="price">— zł</span></article>
-        <article class="dish" data-type="dania"><div class="dish-number">03</div><div><h3>Pad Thai</h3><p>Makaron ryżowy, warzywa, orzeszki ziemne i świeża limonka.</p></div><span class="price">— zł</span></article>
-        <article class="dish" data-type="dania"><div class="dish-number">04</div><div><h3>Curry kokosowe</h3><p>Kremowe mleczko kokosowe, aromatyczne przyprawy i ryż jaśminowy.</p></div><span class="price">— zł</span></article>
-        <article class="dish" data-type="dania"><div class="dish-number">05</div><div><h3>Wok z warzywami</h3><p>Smażone w wysokiej temperaturze warzywa, sos i makaron do wyboru.</p></div><span class="price">— zł</span></article>
-        <article class="dish" data-type="przystawki"><div class="dish-number">06</div><div><h3>Edamame</h3><p>Młode strąki soi z solą morską i sezamem.</p></div><span class="price">— zł</span></article>
-      </div>
-      <p class="menu-disclaimer">Przykładowe pozycje — menu, składniki i ceny wymagają uzupełnienia przed publikacją.</p>
-    </section>
-    <section class="special section" id="specjaly">
-      <div class="special-photo"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1400&q=85" alt="Kolorowe świeże danie"></div>
-      <div class="special-content" data-reveal><p class="eyebrow"><span></span> SMAKUJ BEZ POŚPIECHU</p><h2>Małe detale.<br><em>Wielka różnica.</em></h2><p>Dobry produkt, odpowiednie przyprawy i chwila uwagi. Tak powstaje smak, do którego chce się wracać.</p><a class="button button-outline" href="#kontakt">ZNAJDŹ NAS <span>↗</span></a></div>
-    </section>
-    <section class="gallery section"><div class="section-heading"><div><p class="eyebrow dark"><span></span> ZOBACZ I POCZUJ</p><h2>Smak ma <em>swoje miejsce.</em></h2></div><p>Dobry klimat zaczyna się<br>jeszcze przed pierwszym kęsem.</p></div><div class="gallery-grid"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Wnętrze restauracji"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85" alt="Danie podane na talerzu"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Potrawa z grilla"></div></section>
-    <section class="contact section" id="kontakt"><div><p class="eyebrow"><span></span> ZAPRASZAMY</p><h2>Spotkajmy się<br>przy <em>stole.</em></h2><p class="contact-lead">Zadzwoń i zarezerwuj stolik. Będzie nam miło Cię gościć.</p><a class="button button-orange" href="tel:+12345678910">ZADZWOŃ: +12 345 678 910 <span>↗</span></a></div><div class="contact-details"><div><small>ADRES</small><p>[Uzupełnij adres restauracji]<br>[Kod pocztowy, miasto]</p></div><div><small>GODZINY OTWARCIA</small><p>Pon–Nd: [uzupełnij godziny]</p></div><div><small>TELEFON</small><p><a href="tel:+12345678910">+12 345 678 910</a></p></div></div></section>
-  </main>
-  <footer class="footer"><a class="logo" href="#start"><span class="brand-word">RESTAURACJA</span></a><p>© <span id="year"></span> Restauracja. Wszelkie prawa zastrzeżone.</p><a href="#start">WRÓĆ NA GÓRĘ ↑</a></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="site-header"><a class="wordmark" href="#top">RESTAURACJA<span>®</span></a><nav class="main-nav"><a href="#story">O NAS</a><a href="#menu">MENU</a><a href="#gallery">GALERIA</a><a href="#contact">KONTAKT</a></nav><a class="header-book" href="tel:+12345678910">ZAREZERWUJ STOLIK <b>↗</b></a><button class="nav-toggle" aria-label="Otwórz menu"><i></i><i></i></button></header>
+<main id="top">
+<section class="hero"><div class="hero-image"></div><div class="hero-overlay"></div><div class="hero-inner"><p class="kicker"><span></span> SMAKI AZJI • W SAMYM SERCU MIASTA</p><h1>Azjatycka uczta<br><em>zaczyna się tu.</em></h1><a class="hero-link" href="#menu">ODKRYJ NASZE MENU <span>↘</span></a></div><div class="hero-bottom"><span>RESTAURACJA · AZJATYCKA KUCHNIA</span><span>PRZEWIŃ, ABY ODKRYĆ ↓</span></div><div class="hero-index">01 <i>/</i> 04</div></section>
+<section class="story section" id="story"><div class="story-photo reveal"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1300&q=90" alt="Wnętrze restauracji"><span class="photo-label">RESTAURACJA<br>— OD KUCHNI</span></div><div class="story-copy reveal"><p class="kicker dark"><span></span> POZNAJ NAS LEPIEJ</p><h2>Jak w Hanoi<br>i Bangkoku,<br><em>ale bez jet lagu.</em></h2><p>W naszej restauracji spotykają się inspiracje kuchnią wietnamską i tajską. Aromatyczne przyprawy, świeże składniki i dania przygotowywane z dbałością o każdy szczegół tworzą doświadczenie, do którego chce się wracać.</p><p>Od pierwszego kęsa do ostatniego łyka — zapraszamy do wspólnego stołu.</p><a class="line-link" href="#contact">POZNAJ NAS <b>↗</b></a></div></section>
+<section class="manifesto"><div class="manifesto-image"></div><div class="manifesto-shade"></div><div class="manifesto-copy reveal"><p class="kicker"><span></span> SMAK, KTÓRY ZOSTAJE</p><h2>Autentyczne smaki<br><em>Azji. Blisko Ciebie.</em></h2><p>Wyraziste aromaty, ogień, świeżość i pasja. Łączymy tradycyjne inspiracje z nowoczesnym podejściem do gotowania.</p></div><div class="manifesto-side">FRESH INGREDIENTS · GOOD FOOD · GOOD MOOD</div></section>
+<section class="menu-section section" id="menu"><div class="menu-head reveal"><div><p class="kicker dark"><span></span> COŚ PYSZNEGO</p><h2>Nasze <em>menu.</em></h2></div><p>Odkryj dania pełne aromatów,<br>kolorów i charakteru.</p></div><div class="menu-grid"><article class="menu-card reveal"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=900&q=85" alt="Makaron azjatycki"><span>01</span></div><h3>Pad Thai</h3><p>Makaron ryżowy, warzywa, limonka i orzeszki</p></article><article class="menu-card reveal"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85" alt="Zupa azjatycka"><span>02</span></div><h3>Aromatyczne Pho</h3><p>Esencjonalny bulion, zioła i świeże dodatki</p></article><article class="menu-card reveal"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85" alt="Danie z woka"><span>03</span></div><h3>Wok pełen smaku</h3><p>Warzywa, przyprawy i intensywny aromat</p></article></div><p class="menu-note">Przykładowe propozycje — menu i ceny wymagają uzupełnienia.</p><a class="dark-button" href="#contact">ZAPYTAJ O MENU <span>↗</span></a></section>
+<section class="gallery-section" id="gallery"><div class="gallery-title reveal"><p class="kicker"><span></span> SMAKI I CHWILE</p><h2>Niech przemówią <em>obrazy.</em></h2><p>Przewiń i zobacz, co na Ciebie czeka.</p></div><div class="gallery-track"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=85" alt="Świeże danie"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85" alt="Pizza i dodatki"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Grillowane jedzenie"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Wnętrze lokalu"></div><div class="gallery-controls"><span>PRZESUŃ, ABY ODKRYĆ WIĘCEJ</span><div><button class="gallery-prev" aria-label="Poprzednie zdjęcia">←</button><button class="gallery-next" aria-label="Następne zdjęcia">→</button></div></div></section>
+<section class="contact section" id="contact"><div class="contact-main reveal"><p class="kicker"><span></span> ZAPRASZAMY DO NAS</p><h2>Spotkajmy się<br><em>przy stole.</em></h2><p>Zarezerwuj stolik i spędź z nami dobry czas.</p><a class="orange-button" href="tel:+12345678910">ZADZWOŃ I ZAREZERWUJ <b>↗</b></a></div><div class="contact-info reveal"><div><small>REZERWACJE</small><p><a href="tel:+12345678910">+12 345 678 910</a></p></div><div><small>ADRES</small><p>[Uzupełnij adres]<br>[Miasto, kod pocztowy]</p></div><div><small>GODZINY OTWARCIA</small><p>[Uzupełnij godziny otwarcia]</p></div></div></section>
+</main><footer class="footer"><a class="wordmark" href="#top">RESTAURACJA<span>®</span></a><span>© <span id="year"></span> RESTAURACJA. WSZELKIE PRAWA ZASTRZEŻONE.</span><a href="#top">WRÓĆ NA GÓRĘ ↑</a></footer><script src="script.js"></script>
+</body></html>
