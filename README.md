@@ -1,4 +1,4 @@
-# MORI — Asian Kitchen
+# THAI CURRY — Asian Kitchen
 
 Responsywna, polskojęzyczna strona restauracji. Szablon zawiera sekcje: hero, o nas, kuchnia, menu, galeria, kontakt i rezerwacja telefoniczna.
 
@@ -10,7 +10,7 @@ Responsywna, polskojęzyczna strona restauracji. Szablon zawiera sekcje: hero, o
 - `assets/favicon.svg` — ikona strony
 
 ## Przed publikacją uzupełnij
-1. Nazwę restauracji (obecnie przykładowe MORI).
+1. Nazwę restauracji (obecnie THAI CURRY).
 2. Numer telefonu — obecnie tymczasowy `+48 000 000 000`.
 3. Adres, e-mail i godziny otwarcia.
 4. Prawdziwe menu, składniki i ceny — pozycje są przykładowe.
