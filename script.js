@@ -21,6 +21,7 @@ const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','
 function renderMenu(){
   const query=(search?.value||'').trim().toLocaleLowerCase('pl');
   const data=window.MORI_MENU||[];
+  if(!Array.isArray(data)||!data.length){count.textContent='Pełne menu jest dostępne poniżej.';return;}
   const visible=data.filter(card=>{
     const byCategory=activeFilter==='all'||card.category===activeFilter;
     const text=[card.title,card.subtitle,card.description,card.note,...card.items.flatMap(item=>[item.name,item.price,item.detail])].join(' ').toLocaleLowerCase('pl');
