@@ -15,9 +15,10 @@
 <style id="menu-visibility-guard">
 #menu .menu-heading,#menu .menu-browser,#menu .menu-tools,#menu .menu-search,#menu .menu-tabs,#menu .menu-count,#menu .menu-catalog,#menu .menu-panel,#menu .menu-panel *{opacity:1!important;visibility:visible!important;filter:none!important;clip-path:none!important;animation:none!important}
 #menu .menu-heading,#menu .menu-browser,#menu .menu-panel{transform:none!important;transition:none!important}
-#menu .menu-catalog{display:block!important;columns:2!important;column-gap:15px!important}
-#menu .menu-panel{display:inline-block!important;width:100%!important;break-inside:avoid!important;page-break-inside:avoid!important;vertical-align:top!important;margin:0 0 15px!important}
-@media(max-width:760px){#menu .menu-catalog{columns:1!important}#menu .menu-panel{margin-bottom:12px!important}}
+#menu .menu-catalog{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important;gap:15px!important;columns:initial!important;column-count:initial!important}
+#menu .menu-column{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:15px!important;min-width:0!important}
+#menu .menu-panel{display:block!important;width:100%!important;position:relative!important;margin:0!important;break-inside:initial!important}
+@media(max-width:760px){#menu .menu-catalog{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}#menu .menu-column{gap:12px!important}}
 </style>
 </head>
 <body>
