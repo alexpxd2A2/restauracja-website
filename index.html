@@ -1,74 +1,218 @@
 <!doctype html>
-<html lang="pl" data-theme="mori">
+<html lang="pl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10110e">
-  <meta name="description" content="MORI — autorska kuchnia azjatycka, świeże składniki i smaki inspirowane Dalekim Wschodem.">
-  <title>MORI — kuchnia, która zostaje w pamięci</title>
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="MORI — kuchnia azjatycka, intensywne aromaty, świeże składniki i dobry czas przy wspólnym stole.">
+  <title>MORI — Asian Kitchen</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header" id="top">
-    <a class="logo" href="#top" aria-label="MORI — strona główna"><span class="logo-mark">森</span><span>MORI<small>ASIAN KITCHEN</small></span></a>
-    <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false">☰</button>
-    <nav class="nav">
-      <a href="#o-nas">O nas</a><a href="#menu">Menu</a><a href="#galeria">Galeria</a><a href="#kontakt">Kontakt</a>
-      <a class="nav-call" href="tel:+48000000000">Zadzwoń ↗</a>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="MORI — strona główna">
+      <span class="brand-mark">森</span><span class="brand-name">MORI<small>ASIAN KITCHEN</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Główna nawigacja">
+      <a href="#o-nas">O nas</a><a href="#menu">Menu</a><a href="#specjaly">Specjały</a><a href="#galeria">Galeria</a><a href="#kontakt">Kontakt</a>
+      <a class="nav-book" href="tel:+48000000000">Rezerwuj stolik <span>↗</span></a>
     </nav>
   </header>
-  <main>
-    <section class="hero">
-      <div class="hero-bg"></div>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
       <div class="hero-content">
-        <p class="eyebrow">AZJATYCKA KUCHNIA • AUTORSKI SMAK</p>
-        <h1>Smakuj świat.<br><em>Zatrzymaj chwilę.</em></h1>
-        <p class="hero-copy">Miejsce, w którym spotykają się świeże składniki, aromatyczne przyprawy i przyjemność wspólnego jedzenia.</p>
-        <div class="hero-actions"><a class="button button-gold" href="#menu">Poznaj nasze menu <span>↗</span></a><a class="button button-outline" href="tel:+48000000000">Rezerwuj stolik</a></div>
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> KUCHNIA AZJATYCKA · DOBRY SMAK</p>
+        <h1 id="hero-title"><span>Smak Azji.</span><em>Ogień. Aromat.</em><span>Twoje miejsce.</span></h1>
+        <p class="hero-lead">Miejsce spotkań przy pełnym stole. Odkrywaj znane smaki na nowo i poznawaj te, do których chce się wracać.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Odkryj menu <span>↗</span></a>
+          <a class="button button-ghost" href="tel:+48000000000">Zarezerwuj stolik</a>
+        </div>
+        <div class="hero-meta"><span><i class="status-dot"></i> OTWIERAMY DRZWI DLA DOBREGO SMAKU</span><span>PRZEWIŃ W DÓŁ ↓</span></div>
       </div>
-      <div class="hero-note"><span>01 / 04</span><span>GOOD FOOD. GOOD MOOD.</span></div>
+      <div class="hero-stamp" aria-hidden="true"><span>ASIAN</span><b>森</b><span>KITCHEN</span></div>
     </section>
-    <section class="intro section" id="o-nas">
-      <div class="section-kicker">01 — NASZA FILOZOFIA</div>
-      <div class="intro-grid">
-        <h2>Proste składniki.<br><em>Niezapomniane smaki.</em></h2>
-        <div><p class="lead">W MORI wierzymy, że najlepsze spotkania zaczynają się przy wspólnym stole.</p><p>Łączymy inspiracje kuchnią Azji z własnym podejściem do gotowania. Stawiamy na świeżość, wyraziste aromaty i dania przygotowywane z dbałością o każdy detal.</p><a class="text-link" href="#kontakt">Odwiedź nas <span>→</span></a></div>
+
+    <div class="ticker" aria-label="MORI — kuchnia azjatycka">
+      <div class="ticker-track"><span>FRESH INGREDIENTS <i>✳</i> GOOD FOOD <i>✳</i> ASIAN FLAVOURS <i>✳</i> GOOD COMPANY <i>✳</i></span><span aria-hidden="true">FRESH INGREDIENTS <i>✳</i> GOOD FOOD <i>✳</i> ASIAN FLAVOURS <i>✳</i> GOOD COMPANY <i>✳</i></span></div>
+    </div>
+
+    <section class="about section" id="o-nas">
+      <div class="about-visual reveal reveal-mask">
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1300&q=85" alt="Przytulne wnętrze restauracji">
+        <div class="about-caption"><span>01 / POZNAJ MORI</span><b>Tu zaczyna się<br>dobry wieczór.</b></div>
+        <div class="round-seal" aria-hidden="true"><span>GOOD FOOD · GOOD MOOD ·</span><b>森</b></div>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> KILKA SŁÓW O NAS</p>
+        <h2>Więcej niż<br>posiłek.<br><em>Mała podróż.</em></h2>
+        <p class="large-copy">Wierzymy, że jedzenie najlepiej smakuje wtedy, kiedy można się nim dzielić.</p>
+        <p>MORI powstało z fascynacji kuchnią Azji — jej aromatami, kontrastami i sposobem łączenia prostych składników w wyraziste kompozycje. Chcemy, żeby każdy znalazł tu coś dla siebie: szybki lunch, spokojną kolację albo pretekst do spotkania.</p>
+        <a class="text-link" href="#specjaly">Poznaj naszą filozofię <span>↗</span></a>
       </div>
     </section>
-    <section class="feature">
-      <div class="feature-image"></div><div class="feature-copy"><p class="eyebrow">NASZA KUCHNIA</p><h2>Tworzymy smak,<br><em>niepowtarzalny klimat.</em></h2><p>Od pierwszego aromatu po ostatni kęs — chcemy, żeby każda wizyta była małą podróżą.</p><a class="button button-gold" href="#menu">Zobacz menu ↗</a></div>
+
+    <section class="values">
+      <div class="value-item reveal"><span class="value-number">01</span><div><b>Świeże składniki</b><p>Smak zaczyna się od jakości i dobrego produktu.</p></div><span class="value-icon">✳</span></div>
+      <div class="value-item reveal"><span class="value-number">02</span><div><b>Wyraziste aromaty</b><p>Przyprawy, zioła i kompozycje z charakterem.</p></div><span class="value-icon">✳</span></div>
+      <div class="value-item reveal"><span class="value-number">03</span><div><b>Dobry czas</b><p>Bez pośpiechu. Przy stole, w dobrym towarzystwie.</p></div><span class="value-icon">✳</span></div>
     </section>
+
     <section class="menu-section section" id="menu">
-      <div class="section-kicker">02 — Z MENU</div>
-      <div class="section-heading"><div><p class="eyebrow">WYBIERZ COŚ DLA SIEBIE</p><h2>Nasze <em>propozycje</em></h2></div><p>Przykładowe pozycje — podmień nazwy, opisy i ceny na aktualne menu restauracji.</p></div>
-      <div class="menu-grid">
-        <article class="dish"><div class="dish-photo photo-one"></div><div class="dish-meta"><h3>Wok z warzywami</h3><b>38 zł</b></div><p>Makaron, chrupiące warzywa, aromatyczny sos i świeże zioła.</p><span class="dish-tag">POLECAMY</span></article>
-        <article class="dish"><div class="dish-photo photo-two"></div><div class="dish-meta"><h3>Aromatyczne curry</h3><b>42 zł</b></div><p>Kremowe curry, ryż jaśminowy i kompozycja przypraw.</p></article>
-        <article class="dish"><div class="dish-photo photo-three"></div><div class="dish-meta"><h3>Grillowany specjał</h3><b>46 zł</b></div><p>Marynowane składniki z grilla, podane z dodatkami szefa kuchni.</p></article>
+      <div class="section-top reveal">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 02 / SMAKI MORI</p><h2>Wybierz coś<br><em>dla siebie.</em></h2></div>
+        <p>Od lekkich początków po konkretne dania. Sprawdź przykładowe propozycje z naszego menu.</p>
       </div>
-      <p class="menu-foot">Pełne menu i informacje o alergenach uzyskasz na miejscu.</p>
+      <div class="menu-tabs reveal" role="group" aria-label="Filtruj menu">
+        <button class="menu-tab is-active" type="button" data-filter="all" aria-pressed="true">Wszystko</button>
+        <button class="menu-tab" type="button" data-filter="starters" aria-pressed="false">Na początek</button>
+        <button class="menu-tab" type="button" data-filter="wok" aria-pressed="false">Wok & curry</button>
+        <button class="menu-tab" type="button" data-filter="grill" aria-pressed="false">Z grilla</button>
+      </div>
+      <div class="dishes-grid">
+        <article class="dish-card reveal" data-category="starters">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=85" alt="Azjatyckie pierożki"><span class="dish-index">01</span></div>
+          <div class="dish-info"><div><h3>Chrupiące pierożki</h3><p>Delikatne ciasto, aromatyczny farsz, sos domowy.</p></div><b>28 zł</b></div><span class="dish-category">NA POCZĄTEK</span>
+        </article>
+        <article class="dish-card reveal" data-category="wok">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85" alt="Makaron smażony z warzywami"><span class="dish-index">02</span></div>
+          <div class="dish-info"><div><h3>Wok pełen smaku</h3><p>Makaron, chrupiące warzywa, zioła i sos.</p></div><b>38 zł</b></div><span class="dish-category">WOK</span>
+        </article>
+        <article class="dish-card reveal" data-category="wok">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=85" alt="Miska curry"><span class="dish-index">03</span></div>
+          <div class="dish-info"><div><h3>Kremowe curry</h3><p>Aromatyczny sos, ryż jaśminowy, świeże dodatki.</p></div><b>42 zł</b></div><span class="dish-category">CURRY</span>
+        </article>
+        <article class="dish-card reveal" data-category="starters">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Azjatycka zupa"><span class="dish-index">04</span></div>
+          <div class="dish-info"><div><h3>Zupa dnia</h3><p>Rozgrzewający bulion, świeże zioła i dodatki.</p></div><b>26 zł</b></div><span class="dish-category">NA POCZĄTEK</span>
+        </article>
+        <article class="dish-card reveal" data-category="grill">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Grillowane mięso z dodatkami"><span class="dish-index">05</span></div>
+          <div class="dish-info"><div><h3>Grillowany specjał</h3><p>Marynata, ogień i dodatki szefa kuchni.</p></div><b>46 zł</b></div><span class="dish-category">Z GRILLA</span>
+        </article>
+        <article class="dish-card reveal" data-category="grill">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=85" alt="Danie z grilla"><span class="dish-index">06</span></div>
+          <div class="dish-info"><div><h3>Mix z grilla</h3><p>Kompozycja smaków z lekkimi dodatkami.</p></div><b>52 zł</b></div><span class="dish-category">Z GRILLA</span>
+        </article>
+      </div>
+      <p class="menu-disclaimer">Menu i ceny w tej wersji są przykładowe. Przed publikacją wpisz aktualne dania, ceny i informacje o alergenach.</p>
+      <div class="center-action"><a class="button button-dark" href="#kontakt">Zapytaj o pełne menu <span>↗</span></a></div>
     </section>
-    <section class="quote-band"><p>„Dobre jedzenie łączy ludzi.”</p><span>MORI — ASIAN KITCHEN</span></section>
-    <section class="gallery section" id="galeria">
-      <div class="section-kicker">03 — GALERIA</div><div class="section-heading"><div><p class="eyebrow">ZOBACZ NAS OD ŚRODKA</p><h2>Chwile przy <em>stole</em></h2></div><p>Smaki, spotkania i atmosfera, do której chce się wracać.</p></div>
-      <div class="gallery-grid"><div class="gallery-item gallery-a"></div><div class="gallery-item gallery-b"></div><div class="gallery-item gallery-c"></div></div>
+
+    <section class="special" id="specjaly">
+      <div class="special-image reveal reveal-mask"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85" alt="Danie przygotowane na ogniu"></div>
+      <div class="special-content reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> 03 / CHARAKTER KUCHNI</p>
+        <h2>Wysoka temperatura.<br><em>Jeszcze wyższy poziom smaku.</em></h2>
+        <p>W kuchni liczy się rytm, odpowiedni moment i dobre połączenie składników. To właśnie detale sprawiają, że zwykły posiłek zmienia się w przyjemne doświadczenie.</p>
+        <a class="text-link" href="#kontakt">Zapytaj o nasze specjały <span>↗</span></a>
+      </div>
+      <div class="special-side-note">FLAVOUR IS AN EXPERIENCE</div>
     </section>
-    <section class="contact section" id="kontakt">
-      <div class="section-kicker">04 — ZAPRASZAMY</div><div class="contact-grid">
-        <div><p class="eyebrow">ODWIEDŹ MORI</p><h2>Twój stolik<br><em>już czeka.</em></h2><p class="contact-lead">Zadzwoń, aby zarezerwować stolik lub zapytać o dostępność.</p><a class="button button-gold" href="tel:+48000000000">Zadzwoń: +48 000 000 000 ↗</a></div>
-        <div class="contact-details">
-          <div><span>ADRES</span><p>ul. Przykładowa 12<br>00-000 Warszawa</p></div>
-          <div><span>TELEFON</span><p><a href="tel:+48000000000">+48 000 000 000</a></p></div>
-          <div><span>E-MAIL</span><p><a href="mailto:kontakt@twojarestauracja.pl">kontakt@twojarestauracja.pl</a></p></div>
-          <div><span>GODZINY OTWARCIA</span><p>Pon.–Czw. 12:00–21:00<br>Pt.–Sob. 12:00–22:00<br>Niedz. 12:00–20:00</p></div>
+
+    <section class="quote-section">
+      <div class="quote-glow" aria-hidden="true"></div>
+      <p class="eyebrow reveal"><span class="eyebrow-line"></span> CHWILA DLA SMAKU</p>
+      <blockquote class="reveal">„Najlepsze wspomnienia<br>zaczynają się <em>przy stole.</em>”</blockquote>
+      <span class="quote-mark">MORI · ASIAN KITCHEN</span>
+    </section>
+
+    <section class="experience section">
+      <div class="section-top reveal">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 04 / DOBRY KLIMAT</p><h2>Smak to jedno.<br><em>Atmosfera też.</em></h2></div>
+        <p>Wpadnij na szybki posiłek, zaplanuj spotkanie lub po prostu znajdź chwilę dla siebie.</p>
+      </div>
+      <div class="experience-grid">
+        <article class="experience-card experience-large reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=85" alt="Wnętrze restauracji z nakrytymi stolikami"><div><span>01 / SPOTKANIA</span><h3>Przestrzeń<br>do bycia razem.</h3></div></article>
+        <article class="experience-card reveal"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Kolorowe danie z warzywami"><div><span>02 / SMAK</span><h3>Kolory, aromaty<br>i tekstury.</h3></div></article>
+        <article class="experience-card reveal"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=85" alt="Restauracja przygotowana na przyjęcie gości"><div><span>03 / CHWILE</span><h3>Małe okazje.<br>Wielka przyjemność.</h3></div></article>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="galeria">
+      <div class="section-top reveal">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 05 / ZOBACZ MORI</p><h2>Obrazy mówią<br><em>więcej niż słowa.</em></h2></div>
+        <p>Mały podgląd smaków i atmosfery. Galeria może zostać uzupełniona Twoimi zdjęciami lokalu i dań.</p>
+      </div>
+      <div class="gallery-wrap reveal">
+        <div class="gallery-track" aria-label="Galeria zdjęć">
+          <figure><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=85" alt="Wnętrze restauracji"><figcaption>01 — WNĘTRZE</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85" alt="Świeże kolorowe danie"><figcaption>02 — ŚWIEŻOŚĆ</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85" alt="Danie z grilla"><figcaption>03 — OGIEN</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1000&q=85" alt="Miska azjatyckiej zupy"><figcaption>04 — AROMAT</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85" alt="Danie z woka"><figcaption>05 — SMAK</figcaption></figure>
+        </div>
+        <div class="gallery-controls"><span>PRZESUŃ, ABY ODKRYĆ WIĘCEJ</span><div><button type="button" class="gallery-prev" aria-label="Poprzednie zdjęcia">←</button><button type="button" class="gallery-next" aria-label="Następne zdjęcia">→</button></div></div>
+      </div>
+    </section>
+
+    <section class="reservation">
+      <div class="reservation-bg"></div><div class="reservation-overlay"></div>
+      <div class="reservation-content reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ZAREZERWUJ SWÓJ CZAS</p>
+        <h2>Dobry stół.<br><em>Dobre towarzystwo.</em></h2>
+        <p>Zadzwoń i zarezerwuj stolik. Czekamy na Ciebie.</p>
+        <a class="button button-primary button-large" href="tel:+48000000000">Zadzwoń i zarezerwuj <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="visit section" id="kontakt">
+      <div class="section-top reveal">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 06 / ZNAJDŹ NAS</p><h2>Do zobaczenia<br><em>przy stole.</em></h2></div>
+        <p>Masz pytanie o menu, rezerwację lub większe spotkanie? Zadzwoń — porozmawiamy.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-details reveal">
+          <div class="detail-row"><span>ADRES</span><p>ul. Przykładowa 12<br>00-000 Warszawa</p></div>
+          <div class="detail-row"><span>TELEFON</span><p><a href="tel:+48000000000">+48 000 000 000</a></p></div>
+          <div class="detail-row"><span>E-MAIL</span><p><a href="mailto:kontakt@twojarestauracja.pl">kontakt@twojarestauracja.pl</a></p></div>
+          <div class="detail-row"><span>GODZINY OTWARCIA</span><p>Pon. – Czw. &nbsp; 12:00–21:00<br>Pt. – Sob. &nbsp; 12:00–22:00<br>Niedz. &nbsp; 12:00–20:00</p></div>
+          <a class="button button-primary visit-call" href="tel:+48000000000">Zadzwoń do nas <span>↗</span></a>
+        </div>
+        <div class="map-card reveal">
+          <div class="map-card-image"></div><div class="map-card-overlay"></div>
+          <div class="map-pin"><span>森</span></div>
+          <div class="map-label"><b>MORI</b><span>ASIAN KITCHEN</span><small>W TYM MIEJSCU WPISZ LOKALIZACJĘ</small></div>
         </div>
       </div>
-      <div class="map-placeholder"><span>⌖</span><p>Tutaj wstaw mapę Google z lokalizacją restauracji</p></div>
+    </section>
+
+    <section class="faq section">
+      <div class="faq-heading reveal"><p class="eyebrow"><span class="eyebrow-line"></span> MASZ PYTANIE?</p><h2>Przydatne <em>informacje.</em></h2></div>
+      <div class="faq-list reveal">
+        <details><summary>Czy mogę zarezerwować stolik telefonicznie?<span>+</span></summary><p>Tak. Skorzystaj z przycisku „Zadzwoń i zarezerwuj”, aby skontaktować się z restauracją.</p></details>
+        <details><summary>Czy menu może się zmieniać?<span>+</span></summary><p>Tak. Aktualne pozycje, ceny i dostępność dań najlepiej potwierdzić bezpośrednio w restauracji.</p></details>
+        <details><summary>Gdzie znajdę informacje o alergenach?<span>+</span></summary><p>Przed zamówieniem poinformuj obsługę o alergiach i poproś o aktualne informacje o składnikach.</p></details>
+        <details><summary>Czy można zorganizować większe spotkanie?<span>+</span></summary><p>Skontaktuj się telefonicznie, aby ustalić szczegóły, liczbę osób i dostępne terminy.</p></details>
+      </div>
     </section>
   </main>
-  <footer class="footer"><a class="logo" href="#top"><span class="logo-mark">森</span><span>MORI<small>ASIAN KITCHEN</small></span></a><p>© <span id="year"></span> MORI. Wszelkie prawa zastrzeżone.</p><a href="#top">Wróć na górę ↑</a></footer>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <a class="brand" href="#top"><span class="brand-mark">森</span><span class="brand-name">MORI<small>ASIAN KITCHEN</small></span></a>
+      <p>Kuchnia azjatycka. Dobry smak. Dobre spotkania.</p>
+      <a class="footer-phone" href="tel:+48000000000">+48 000 000 000 ↗</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> MORI. WSZELKIE PRAWA ZASTRZEŻONE.</span><span>WYKONANE Z MIŁOŚCIĄ DO DOBREGO SMAKU</span><a href="#top">WRÓĆ NA GÓRĘ ↑</a></div>
+  </footer>
+
+  <div class="mobile-bookbar"><a href="tel:+48000000000"><span>Rezerwacja telefoniczna</span><b>Zadzwoń ↗</b></a></div>
   <script src="script.js"></script>
 </body>
 </html>
