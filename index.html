@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#11110f">
-  <meta name="description" content="Autorska kuchnia azjatycka. Poznaj nasze menu, specjały i zarezerwuj stolik.">
-  <title>VI WOK — Smak, który zostaje</title>
+  <meta name="description" content="Restauracja. Poznaj nasze menu, specjały i zarezerwuj stolik.">
+  <title>Restauracja — Smak, który zostaje</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="topline"><span>ŚWIEŻE SKŁADNIKI</span><span>•</span><span>AZJATYCKA KUCHNIA</span><span>•</span><span>WYJĄTKOWY SMAK</span></div>
+  <div class="topline"><span class="ticker-track"><span>ŚWIEŻE SKŁADNIKI</span><span>•</span><span>AZJATYCKA KUCHNIA</span><span>•</span><span>WYJĄTKOWY SMAK</span></div>
   <header class="header">
-    <a class="logo" href="#start" aria-label="Strona główna">VI<span>WOK</span><i>.</i></a>
+    <a class="logo" href="#start" aria-label="Strona główna"><span class="brand-word">RESTAURACJA</span></a>
     <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav">
       <a href="#o-nas">O NAS</a><a href="#menu">MENU</a><a href="#specjaly">SPECJAŁY</a><a href="#kontakt">KONTAKT</a>
@@ -22,9 +22,9 @@
     </nav>
   </header>
   <main>
-    <section class="hero" id="start">
+    <section class="hero" id="start" data-parallax>
       <div class="hero-shade"></div>
-      <div class="hero-content">
+      <div class="hero-content" data-reveal>
         <p class="eyebrow"><span></span> SMAKI AZJI W NOWYM WYDANIU</p>
         <h1>Więcej niż<br><em>dobry smak.</em></h1>
         <p class="hero-copy">Miejsce, w którym spotykają się aromaty Azji, świeże składniki i pasja do gotowania.</p>
@@ -35,10 +35,10 @@
     </section>
     <section class="intro section" id="o-nas">
       <div class="intro-image"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1100&q=85" alt="Przytulne wnętrze restauracji"><span class="image-stamp">GOOD<br>FOOD<br>GOOD<br>MOOD</span></div>
-      <div class="intro-copy"><p class="eyebrow dark"><span></span> POZNAJ NAS</p><h2>Pasja, którą<br>czuć w każdym <em>kęsie.</em></h2><p>Wierzymy, że najlepsze spotkania zaczynają się przy wspólnym stole. Łączymy inspiracje kuchnią azjatycką z dbałością o jakość składników i każdy detal na talerzu.</p><p>Wpadnij na szybki lunch, spokojną kolację albo spotkanie z bliskimi. Zadbamy o resztę.</p><a class="under-link" href="#kontakt">ODWIEDŹ NAS <span>↗</span></a></div>
+      <div class="intro-copy" data-reveal><p class="eyebrow dark"><span></span> POZNAJ NAS</p><h2>Pasja, którą<br>czuć w każdym <em>kęsie.</em></h2><p>Wierzymy, że najlepsze spotkania zaczynają się przy wspólnym stole. Łączymy inspiracje kuchnią azjatycką z dbałością o jakość składników i każdy detal na talerzu.</p><p>Wpadnij na szybki lunch, spokojną kolację albo spotkanie z bliskimi. Zadbamy o resztę.</p><a class="under-link" href="#kontakt">ODWIEDŹ NAS <span>↗</span></a></div>
     </section>
     <section class="menu-section section" id="menu">
-      <div class="section-heading"><div><p class="eyebrow"><span></span> COŚ DOBREGO DLA CIEBIE</p><h2>Nasze <em>menu.</em></h2></div><p>Wyraziste smaki, świeże produkty<br>i dania przygotowywane z sercem.</p></div>
+      <div class="section-heading" data-reveal><div><p class="eyebrow"><span></span> COŚ DOBREGO DLA CIEBIE</p><h2>Nasze <em>menu.</em></h2></div><p>Wyraziste smaki, świeże produkty<br>i dania przygotowywane z sercem.</p></div>
       <div class="menu-tabs" role="tablist" aria-label="Kategorie menu">
         <button class="tab active" data-category="wszystko" role="tab" aria-selected="true">WSZYSTKO</button><button class="tab" data-category="przystawki" role="tab" aria-selected="false">PRZYSTAWKI</button><button class="tab" data-category="zupy" role="tab" aria-selected="false">ZUPY</button><button class="tab" data-category="dania" role="tab" aria-selected="false">DANIA GŁÓWNE</button>
       </div>
@@ -54,12 +54,12 @@
     </section>
     <section class="special section" id="specjaly">
       <div class="special-photo"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1400&q=85" alt="Kolorowe świeże danie"></div>
-      <div class="special-content"><p class="eyebrow"><span></span> SMAKUJ BEZ POŚPIECHU</p><h2>Małe detale.<br><em>Wielka różnica.</em></h2><p>Dobry produkt, odpowiednie przyprawy i chwila uwagi. Tak powstaje smak, do którego chce się wracać.</p><a class="button button-outline" href="#kontakt">ZNAJDŹ NAS <span>↗</span></a></div>
+      <div class="special-content" data-reveal><p class="eyebrow"><span></span> SMAKUJ BEZ POŚPIECHU</p><h2>Małe detale.<br><em>Wielka różnica.</em></h2><p>Dobry produkt, odpowiednie przyprawy i chwila uwagi. Tak powstaje smak, do którego chce się wracać.</p><a class="button button-outline" href="#kontakt">ZNAJDŹ NAS <span>↗</span></a></div>
     </section>
     <section class="gallery section"><div class="section-heading"><div><p class="eyebrow dark"><span></span> ZOBACZ I POCZUJ</p><h2>Smak ma <em>swoje miejsce.</em></h2></div><p>Dobry klimat zaczyna się<br>jeszcze przed pierwszym kęsem.</p></div><div class="gallery-grid"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Wnętrze restauracji"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85" alt="Danie podane na talerzu"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Potrawa z grilla"></div></section>
     <section class="contact section" id="kontakt"><div><p class="eyebrow"><span></span> ZAPRASZAMY</p><h2>Spotkajmy się<br>przy <em>stole.</em></h2><p class="contact-lead">Zadzwoń i zarezerwuj stolik. Będzie nam miło Cię gościć.</p><a class="button button-orange" href="tel:+12345678910">ZADZWOŃ: +12 345 678 910 <span>↗</span></a></div><div class="contact-details"><div><small>ADRES</small><p>[Uzupełnij adres restauracji]<br>[Kod pocztowy, miasto]</p></div><div><small>GODZINY OTWARCIA</small><p>Pon–Nd: [uzupełnij godziny]</p></div><div><small>TELEFON</small><p><a href="tel:+12345678910">+12 345 678 910</a></p></div></div></section>
   </main>
-  <footer class="footer"><a class="logo" href="#start">VI<span>WOK</span><i>.</i></a><p>© <span id="year"></span> VIWOK. Wszelkie prawa zastrzeżone.</p><a href="#start">WRÓĆ NA GÓRĘ ↑</a></footer>
+  <footer class="footer"><a class="logo" href="#start"><span class="brand-word">RESTAURACJA</span></a><p>© <span id="year"></span> Restauracja. Wszelkie prawa zastrzeżone.</p><a href="#start">WRÓĆ NA GÓRĘ ↑</a></footer>
   <script src="script.js"></script>
 </body>
 </html>
