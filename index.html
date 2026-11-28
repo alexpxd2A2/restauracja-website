@@ -11,7 +11,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-menu-fix.css">
+<style id="menu-visibility-guard">
+#menu .menu-heading,#menu .menu-browser,#menu .menu-tools,#menu .menu-search,#menu .menu-tabs,#menu .menu-count,#menu .menu-catalog,#menu .menu-panel,#menu .menu-panel *{opacity:1!important;visibility:visible!important;filter:none!important;clip-path:none!important;animation:none!important}
+#menu .menu-heading,#menu .menu-browser,#menu .menu-panel{transform:none!important;transition:none!important}
+#menu .menu-catalog{display:block!important;columns:2!important;column-gap:15px!important}
+#menu .menu-panel{display:inline-block!important;width:100%!important;break-inside:avoid!important;page-break-inside:avoid!important;vertical-align:top!important;margin:0 0 15px!important}
+@media(max-width:760px){#menu .menu-catalog{columns:1!important}#menu .menu-panel{margin-bottom:12px!important}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Przejdź do treści</a>
