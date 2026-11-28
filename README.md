@@ -20,4 +20,4 @@ Responsywna, polskojęzyczna strona restauracji. Szablon zawiera sekcje: hero, o
 W repozytorium wybierz Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
 
 ## Menu
-Pełny katalog menu jest przechowywany w `menu-data.js` i ładowany przed `script.js`. Zawiera kategorie, pozycje, warianty i ceny ze strony [Thai Curry Asian Flavors](https://www.thaicurryasianflavors.com/). Kilka niejednoznaczności oryginalnego zapisu (m.in. dodatkowa cena w sekcji drobiowej oraz brak ceny dania Kim Chi) jest oznaczonych bez zgadywania.
+Pełny katalog menu znajduje się w `menu-data.js` i jest również renderowany statycznie w `index.html`. Dane, nazwy, warianty, opisy i ceny zostały przeniesione z pliku menu przekazanego przez użytkownika. Nie dopisano osobnych cen sosów do woka, ponieważ źródło ich nie podaje.
