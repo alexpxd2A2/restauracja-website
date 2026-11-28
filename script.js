@@ -27,12 +27,14 @@ function renderMenu(){
     const text=[card.title,card.subtitle,card.description,card.note,...card.items.flatMap(item=>[item.name,item.price,item.detail])].join(' ').toLocaleLowerCase('pl');
     return byCategory&&(!query||text.includes(query));
   });
-  catalog.innerHTML=visible.map(card=>`<article class="menu-panel">
+  const rendered=visible.map(card=>`<article class="menu-panel" data-category="${escapeHTML(card.category)}">
     <header class="menu-panel-head"><div><span>${escapeHTML(card.subtitle||'')}</span><h3>${escapeHTML(card.title)}</h3></div><i>森</i></header>
     ${card.description?`<p class="menu-panel-description">${escapeHTML(card.description)}</p>`:''}
     <ul class="menu-options">${card.items.map(item=>`<li><div><span>${escapeHTML(item.name)}</span>${item.detail?`<small>${escapeHTML(item.detail)}</small>`:''}</div><b>${escapeHTML(item.price)}</b></li>`).join('')}</ul>
     ${card.note?`<p class="menu-panel-note">${escapeHTML(card.note)}</p>`:''}
-  </article>`).join('');
+  </article>`);
+  const split=Math.ceil(rendered.length/2);
+  catalog.innerHTML=`<div class="menu-column">${rendered.slice(0,split).join('')}</div><div class="menu-column">${rendered.slice(split).join('')}</div>`;
   count.textContent=query||activeFilter!=='all'?(`Pozycji w wynikach: ${visible.length} / ${data.length}`):(`Kategorie menu: ${data.length}`);
   if(!visible.length)catalog.innerHTML='<p class="menu-empty">Nie znaleziono pozycji. Spróbuj innej nazwy.</p>';
 }
