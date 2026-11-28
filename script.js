@@ -35,7 +35,7 @@ function renderMenu(){
   </article>`);
   const split=Math.ceil(rendered.length/2);
   catalog.innerHTML=`<div class="menu-column">${rendered.slice(0,split).join('')}</div><div class="menu-column">${rendered.slice(split).join('')}</div>`;
-  count.textContent=query||activeFilter!=='all'?(`Pozycji w wynikach: ${visible.length} / ${data.length}`):(`Kategorie menu: ${data.length}`);
+  count.textContent=query||activeFilter!=='all'?(`Grupy w wynikach: ${visible.length} / ${data.length}`):(`Grupy menu: ${data.length}`);
   if(!visible.length)catalog.innerHTML='<p class="menu-empty">Nie znaleziono pozycji. Spróbuj innej nazwy.</p>';
 }
 tabs.forEach(tab=>tab.addEventListener('click',()=>{activeFilter=tab.dataset.filter;tabs.forEach(item=>{const selected=item===tab;item.classList.toggle('is-active',selected);item.setAttribute('aria-pressed',String(selected));});renderMenu();}));
