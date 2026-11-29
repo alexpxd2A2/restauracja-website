@@ -28,6 +28,7 @@ function renderMenu(){
     return byCategory&&(!query||text.includes(query));
   });
   const rendered=visible.map(card=>`<article class="menu-panel" data-category="${escapeHTML(card.category)}" data-group="${escapeHTML(card.group)}">
+    ${card.image?`<div class="menu-panel-photo"><img src="${escapeHTML(card.image)}" alt="${escapeHTML(card.imageAlt||card.title)}" loading="lazy" decoding="async"><span class="photo-label">ZDJĘCIE DANIA</span></div>`:""}
     <header class="menu-panel-head"><div><span>${escapeHTML(card.subtitle||'')}</span><h3>${escapeHTML(card.title)}</h3></div><i>TC</i></header>
     ${card.description?`<p class="menu-panel-description">${escapeHTML(card.description)}</p>`:''}
     <ul class="menu-options">${card.items.map(item=>`<li><div><span>${escapeHTML(item.name)}</span>${item.detail?`<small>${escapeHTML(item.detail)}</small>`:''}</div><b>${escapeHTML(item.price)}</b></li>`).join('')}</ul>
