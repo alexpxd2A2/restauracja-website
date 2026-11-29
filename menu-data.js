@@ -1,7 +1,7 @@
-/* Menu wiernie przepisane z pliku przesłanego przez użytkownika (Wklejony tekst.txt). */
+/* Menu z pliku źródłowego; każdy nagłówek ma osobny filtr i grupę nadrzędną. */
 window.MORI_MENU = [
   {
-    "category": "starters",
+    "category": "wiosenne-roladki",
     "title": "Wiosenne roladki (2 szt.)",
     "subtitle": "Przystawki",
     "description": "Świeży ogórek, sałata, kolendra, prażona cebula, makaron Bún i sos rybny.",
@@ -14,10 +14,12 @@ window.MORI_MENU = [
         "name": "Z wołowiną / z krewetkami",
         "price": "20,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Wiosenne roladki",
+    "group": "starters"
   },
   {
-    "category": "starters",
+    "category": "przekaski-desery",
     "title": "Przekąski i desery",
     "subtitle": "Przystawki",
     "items": [
@@ -53,10 +55,12 @@ window.MORI_MENU = [
         "name": "Owoce w cieście (ananas / banan)",
         "price": "14,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Przekąski i desery",
+    "group": "starters"
   },
   {
-    "category": "starters",
+    "category": "krewetki-kalmary",
     "title": "Krewetki i kalmary",
     "subtitle": "Przystawki",
     "items": [
@@ -76,10 +80,12 @@ window.MORI_MENU = [
         "name": "Krewetki z sosem chilli",
         "price": "40,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Krewetki i kalmary",
+    "group": "starters"
   },
   {
-    "category": "starters",
+    "category": "uczta-drobiowa",
     "title": "Uczta drobiowa",
     "subtitle": "Podawane z ryżem i surówką",
     "items": [
@@ -119,10 +125,12 @@ window.MORI_MENU = [
         "name": "Udko z kurczaka po wietnamsku",
         "price": "35,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Uczta drobiowa",
+    "group": "starters"
   },
   {
-    "category": "soups",
+    "category": "zupa-tom-yum",
     "title": "Zupa Tom Yum",
     "subtitle": "Zupy",
     "description": "Świeże warzywa, smak pikantno-kwaśny i zioła.",
@@ -135,10 +143,12 @@ window.MORI_MENU = [
         "name": "Z krewetkami",
         "price": "23,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Tom Yum",
+    "group": "soups"
   },
   {
-    "category": "soups",
+    "category": "zupa-ramen-miso",
     "title": "Zupa Ramen Miso",
     "subtitle": "Zupy · Ramen",
     "description": "Tofu, grzyby Shimeji, kapusta pak choy, algi, jajko, makaron ramen i ciemna pasta miso z fermentowanej soi.",
@@ -167,10 +177,12 @@ window.MORI_MENU = [
         "name": "Z łososiem",
         "price": "47,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Ramen Miso",
+    "group": "soups"
   },
   {
-    "category": "soups",
+    "category": "zupa-tom-kha-kai",
     "title": "Zupa Tom Kha Kai",
     "subtitle": "Zupy",
     "description": "Z mlekiem kokosowym, świeżymi warzywami i ziołami.",
@@ -183,10 +195,12 @@ window.MORI_MENU = [
         "name": "Z krewetkami",
         "price": "23,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Tom Kha Kai",
+    "group": "soups"
   },
   {
-    "category": "soups",
+    "category": "zupa-pho-duza",
     "title": "Zupa Phở (duża)",
     "subtitle": "Zupy",
     "description": "Z makaronem ryżowym, dymką i kiełkami.",
@@ -211,10 +225,12 @@ window.MORI_MENU = [
         "name": "Z krewetkami",
         "price": "39,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Phở (duża)",
+    "group": "soups"
   },
   {
-    "category": "soups",
+    "category": "udon",
     "title": "Udon",
     "subtitle": "Makarony",
     "description": "Grzyby shiitake, szczypior, czerwona cebula, pak choi, marynowana rzodkiew i sezam.",
@@ -239,10 +255,12 @@ window.MORI_MENU = [
         "name": "Z tofu gotowanym",
         "price": "40,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Udon",
+    "group": "soups"
   },
   {
-    "category": "soups",
+    "category": "ramen-shio-shoyu",
     "title": "Ramen Shio i Shoyu",
     "subtitle": "Ramen",
     "items": [
@@ -256,10 +274,12 @@ window.MORI_MENU = [
         "price": "47,00 zł",
         "detail": "Tare shoyu, olej czosnkowy, bambus, jajko, szczypior, czerwona cebula, kiełki mung, pak choi, nori i sezam."
       }
-    ]
+    ],
+    "filterLabel": "Ramen Shio / Shoyu",
+    "group": "soups"
   },
   {
-    "category": "soups",
+    "category": "zupa-ramen-laksa",
     "title": "Zupa Ramen Laksa",
     "subtitle": "Zupy · Ramen",
     "description": "Mleko kokosowe, tofu, algi, kapusta pak choy, nori, jajko, świeże zioła, kiełki i makaron ramen.",
@@ -288,10 +308,12 @@ window.MORI_MENU = [
         "name": "Z łososiem",
         "price": "47,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Ramen Laksa",
+    "group": "soups"
   },
   {
-    "category": "mains",
+    "category": "salatka-bun",
     "title": "Sałatka z makaronem Bún",
     "subtitle": "Dania główne",
     "description": "Makaron ryżowy Bún lub udon, papryka, sałata i ogórek.",
@@ -316,10 +338,12 @@ window.MORI_MENU = [
         "name": "Z krewetkami",
         "price": "42,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Sałatka Bún",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "pad-thai",
     "title": "Pad Thai",
     "subtitle": "Dania główne",
     "description": "Makaron ryżowy smażony, jajko, kiełki i sos tamaryndowy.",
@@ -348,10 +372,12 @@ window.MORI_MENU = [
         "name": "Z kaczką / z krewetkami",
         "price": "40,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Pad Thai",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "thai-basil",
     "title": "Thai Basil",
     "subtitle": "Dania główne",
     "description": "W sosie tajskim, ze świeżymi warzywami i bazylią, podawane z ryżem i surówką.",
@@ -380,10 +406,12 @@ window.MORI_MENU = [
         "name": "Z kaczką / z krewetkami",
         "price": "42,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Thai Basil",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "hoi-sin",
     "title": "Hoi Sin na gorącym półmisku",
     "subtitle": "Dania główne",
     "description": "Świeże warzywa smażone w sosie hoi sin, podawane z ryżem i surówką.",
@@ -412,10 +440,12 @@ window.MORI_MENU = [
         "name": "Z kaczką / z krewetkami",
         "price": "42,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Hoi Sin",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "thai-curry",
     "title": "Thai Curry do wyboru",
     "subtitle": "Zielone · Czerwone · Mussaman · Żółte",
     "description": "Świeże warzywa, mleko kokosowe, curry i zioła. Podawane z ryżem.",
@@ -440,10 +470,12 @@ window.MORI_MENU = [
         "name": "Z kaczką / z krewetkami",
         "price": "40,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Thai Curry",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "thai-nut",
     "title": "Thai Nut",
     "subtitle": "Dania główne",
     "description": "W sosie tajskim, ze świeżymi warzywami i orzechami nerkowca. Podawane z ryżem.",
@@ -472,10 +504,12 @@ window.MORI_MENU = [
         "name": "Z kaczką / z krewetkami",
         "price": "40,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Thai Nut",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "teriyaki",
     "title": "Dania w sosie Teriyaki",
     "subtitle": "Dania główne",
     "description": "W sosie Teriyaki z warzywami, podawane z ryżem i surówką.",
@@ -500,10 +534,12 @@ window.MORI_MENU = [
         "name": "Z kaczką / z krewetkami",
         "price": "40,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Teriyaki",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "ostre-sate",
     "title": "Ostre Sate na gorącym półmisku",
     "subtitle": "Dania główne",
     "description": "Świeże warzywa smażone w ostrym, pikantnym sosie Sate. Podawane z ryżem i surówką.",
@@ -532,10 +568,12 @@ window.MORI_MENU = [
         "name": "Z kaczką / z krewetkami",
         "price": "40,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Ostre Sate",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "pho-tron",
     "title": "Dania Phở Trộn wietnamskie",
     "subtitle": "Dania główne",
     "description": "Makaron ryżowy lub makaron Mi ramen, gotowany ze świeżymi warzywami w sosie.",
@@ -560,10 +598,12 @@ window.MORI_MENU = [
         "name": "Z kaczką / z krewetkami",
         "price": "42,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Phở Trộn",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "luk-lak",
     "title": "Dania w sosie Luk Lak",
     "subtitle": "Na gorącym półmisku",
     "description": "W sosie wietnamskim z warzywami, podawane z ryżem i surówką.",
@@ -584,10 +624,12 @@ window.MORI_MENU = [
         "name": "Z wołowiną",
         "price": "40,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Luk Lak",
+    "group": "mains"
   },
   {
-    "category": "mains",
+    "category": "dodatki",
     "title": "Dodatki",
     "subtitle": "Do dań",
     "items": [
@@ -619,10 +661,12 @@ window.MORI_MENU = [
         "name": "Pałeczki",
         "price": "2,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Dodatki",
+    "group": "mains"
   },
   {
-    "category": "wok",
+    "category": "wok-bez-sosu",
     "title": "Dania bez sosu — skomponuj własne danie z woka",
     "subtitle": "Własny wok",
     "description": "Do wyboru: ryż smażony, makaron sojowy, makaron ryżowy wstążki, makaron chiński pszenny lub udon (gruby makaron pszenny).",
@@ -655,10 +699,12 @@ window.MORI_MENU = [
         "name": "Z kaczką / z krewetkami",
         "price": "42,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Wok bez sosu",
+    "group": "wok"
   },
   {
-    "category": "wok",
+    "category": "wok-z-sosem",
     "title": "Potrawy z sosem — skomponuj własne danie z woka",
     "subtitle": "Własny wok · Podawane z ryżem i surówką",
     "description": "Wybierz główny składnik, a następnie jeden z sosów dostępnych w menu.",
@@ -704,10 +750,12 @@ window.MORI_MENU = [
         "price": "42,00 zł"
       }
     ],
-    "note": "Sosy do wyboru: słodko-kwaśny · słodko-pikantny · z warzywami · po seczuańsku · pikantny · w 5 smakach · ananasowy · z czarnym pieprzem · czosnkowy."
+    "note": "Sosy do wyboru: słodko-kwaśny · słodko-pikantny · z warzywami · po seczuańsku · pikantny · w 5 smakach · ananasowy · z czarnym pieprzem · czosnkowy.",
+    "filterLabel": "Wok z sosem",
+    "group": "wok"
   },
   {
-    "category": "drinks",
+    "category": "napoje-zimne",
     "title": "Napoje zimne",
     "subtitle": "Napoje",
     "items": [
@@ -755,10 +803,12 @@ window.MORI_MENU = [
         "name": "Fuze Tea 0,5 l",
         "price": "10,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Napoje zimne",
+    "group": "drinks"
   },
   {
-    "category": "drinks",
+    "category": "herbaty-kawa",
     "title": "Herbaty i kawa wietnamska",
     "subtitle": "Napoje",
     "items": [
@@ -785,10 +835,12 @@ window.MORI_MENU = [
         "price": "18,00 zł",
         "detail": "Mrożona kawa z dużą ilością skondensowanego mleka."
       }
-    ]
+    ],
+    "filterLabel": "Herbaty i kawa",
+    "group": "drinks"
   },
   {
-    "category": "drinks",
+    "category": "lemoniady",
     "title": "Lemoniady",
     "subtitle": "Napoje",
     "items": [
@@ -820,6 +872,8 @@ window.MORI_MENU = [
         "name": "Lemoniada malinowa",
         "price": "16,00 zł"
       }
-    ]
+    ],
+    "filterLabel": "Lemoniady",
+    "group": "drinks"
   }
 ];
