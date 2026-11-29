@@ -1,4 +1,4 @@
-/* Menu źródłowe. Każdy nagłówek ma indywidualny filtr. */
+/* Menu przepisane z pliku źródłowego; group odpowiada nagłówkom oznaczonym pogrubieniem. */
 window.MORI_MENU = [
   {
     "category": "wiosenne-roladki",
@@ -16,7 +16,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Wiosenne roladki (2 szt.)",
-    "group": "starters"
+    "group": "przystawki"
   },
   {
     "category": "przekaski-desery",
@@ -57,7 +57,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Przekąski i desery",
-    "group": "starters"
+    "group": "przekaski"
   },
   {
     "category": "krewetki-kalmary",
@@ -82,7 +82,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Krewetki i kalmary",
-    "group": "starters"
+    "group": "przekaski"
   },
   {
     "category": "uczta-drobiowa",
@@ -127,7 +127,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Uczta drobiowa",
-    "group": "starters"
+    "group": "przekaski"
   },
   {
     "category": "zupa-tom-yum",
@@ -145,7 +145,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Zupa Tom Yum",
-    "group": "soups"
+    "group": "zupa"
   },
   {
     "category": "zupa-ramen-miso",
@@ -179,7 +179,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Zupa Ramen Miso",
-    "group": "soups"
+    "group": "zupa"
   },
   {
     "category": "zupa-tom-kha-kai",
@@ -197,7 +197,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Zupa Tom Kha Kai",
-    "group": "soups"
+    "group": "zupa"
   },
   {
     "category": "zupa-pho-duza",
@@ -227,7 +227,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Zupa Phở (duża)",
-    "group": "soups"
+    "group": "zupa"
   },
   {
     "category": "udon",
@@ -257,7 +257,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Udon",
-    "group": "soups"
+    "group": "zupa"
   },
   {
     "category": "ramen-shio-shoyu",
@@ -276,7 +276,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Ramen Shio i Shoyu",
-    "group": "soups"
+    "group": "zupa"
   },
   {
     "category": "zupa-ramen-laksa",
@@ -310,7 +310,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Zupa Ramen Laksa",
-    "group": "soups"
+    "group": "zupa"
   },
   {
     "category": "salatka-bun",
@@ -340,7 +340,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Sałatka z makaronem Bún",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "pad-thai",
@@ -374,7 +374,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Pad Thai",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "thai-basil",
@@ -408,7 +408,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Thai Basil",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "hoi-sin",
@@ -442,7 +442,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Hoi Sin na gorącym półmisku",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "thai-curry",
@@ -472,7 +472,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Thai Curry do wyboru",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "thai-nut",
@@ -506,7 +506,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Thai Nut",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "teriyaki",
@@ -536,7 +536,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Dania w sosie Teriyaki",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "ostre-sate",
@@ -570,7 +570,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Ostre Sate na gorącym półmisku",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "pho-tron",
@@ -600,7 +600,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Dania Phở Trộn wietnamskie",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "luk-lak",
@@ -626,7 +626,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Dania w sosie Luk Lak",
-    "group": "mains"
+    "group": "dania-glowne"
   },
   {
     "category": "dodatki",
@@ -663,7 +663,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Dodatki",
-    "group": "mains"
+    "group": "dodatki"
   },
   {
     "category": "wok-bez-sosu",
@@ -701,7 +701,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Dania bez sosu — skomponuj własne danie z woka",
-    "group": "wok"
+    "group": "dodatki"
   },
   {
     "category": "wok-z-sosem",
@@ -752,7 +752,7 @@ window.MORI_MENU = [
     ],
     "note": "Sosy do wyboru: słodko-kwaśny · słodko-pikantny · z warzywami · po seczuańsku · pikantny · w 5 smakach · ananasowy · z czarnym pieprzem · czosnkowy.",
     "filterLabel": "Potrawy z sosem — skomponuj własne danie z woka",
-    "group": "wok"
+    "group": "dodatki"
   },
   {
     "category": "napoje-zimne",
@@ -805,7 +805,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Napoje zimne",
-    "group": "drinks"
+    "group": "napoje-zimne"
   },
   {
     "category": "herbaty-kawa",
@@ -837,7 +837,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Herbaty i kawa wietnamska",
-    "group": "drinks"
+    "group": "napoje"
   },
   {
     "category": "lemoniady",
@@ -874,6 +874,6 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Lemoniady",
-    "group": "drinks"
+    "group": "napoje"
   }
 ];
