@@ -1,4 +1,4 @@
-/* Menu z pliku źródłowego; każdy nagłówek ma osobny filtr i grupę nadrzędną. */
+/* Menu źródłowe. Każdy nagłówek ma indywidualny filtr. */
 window.MORI_MENU = [
   {
     "category": "wiosenne-roladki",
@@ -15,7 +15,7 @@ window.MORI_MENU = [
         "price": "20,00 zł"
       }
     ],
-    "filterLabel": "Wiosenne roladki",
+    "filterLabel": "Wiosenne roladki (2 szt.)",
     "group": "starters"
   },
   {
@@ -144,7 +144,7 @@ window.MORI_MENU = [
         "price": "23,00 zł"
       }
     ],
-    "filterLabel": "Tom Yum",
+    "filterLabel": "Zupa Tom Yum",
     "group": "soups"
   },
   {
@@ -178,7 +178,7 @@ window.MORI_MENU = [
         "price": "47,00 zł"
       }
     ],
-    "filterLabel": "Ramen Miso",
+    "filterLabel": "Zupa Ramen Miso",
     "group": "soups"
   },
   {
@@ -196,7 +196,7 @@ window.MORI_MENU = [
         "price": "23,00 zł"
       }
     ],
-    "filterLabel": "Tom Kha Kai",
+    "filterLabel": "Zupa Tom Kha Kai",
     "group": "soups"
   },
   {
@@ -226,7 +226,7 @@ window.MORI_MENU = [
         "price": "39,00 zł"
       }
     ],
-    "filterLabel": "Phở (duża)",
+    "filterLabel": "Zupa Phở (duża)",
     "group": "soups"
   },
   {
@@ -275,7 +275,7 @@ window.MORI_MENU = [
         "detail": "Tare shoyu, olej czosnkowy, bambus, jajko, szczypior, czerwona cebula, kiełki mung, pak choi, nori i sezam."
       }
     ],
-    "filterLabel": "Ramen Shio / Shoyu",
+    "filterLabel": "Ramen Shio i Shoyu",
     "group": "soups"
   },
   {
@@ -309,7 +309,7 @@ window.MORI_MENU = [
         "price": "47,00 zł"
       }
     ],
-    "filterLabel": "Ramen Laksa",
+    "filterLabel": "Zupa Ramen Laksa",
     "group": "soups"
   },
   {
@@ -339,7 +339,7 @@ window.MORI_MENU = [
         "price": "42,00 zł"
       }
     ],
-    "filterLabel": "Sałatka Bún",
+    "filterLabel": "Sałatka z makaronem Bún",
     "group": "mains"
   },
   {
@@ -441,7 +441,7 @@ window.MORI_MENU = [
         "price": "42,00 zł"
       }
     ],
-    "filterLabel": "Hoi Sin",
+    "filterLabel": "Hoi Sin na gorącym półmisku",
     "group": "mains"
   },
   {
@@ -471,7 +471,7 @@ window.MORI_MENU = [
         "price": "40,00 zł"
       }
     ],
-    "filterLabel": "Thai Curry",
+    "filterLabel": "Thai Curry do wyboru",
     "group": "mains"
   },
   {
@@ -535,7 +535,7 @@ window.MORI_MENU = [
         "price": "40,00 zł"
       }
     ],
-    "filterLabel": "Teriyaki",
+    "filterLabel": "Dania w sosie Teriyaki",
     "group": "mains"
   },
   {
@@ -569,7 +569,7 @@ window.MORI_MENU = [
         "price": "40,00 zł"
       }
     ],
-    "filterLabel": "Ostre Sate",
+    "filterLabel": "Ostre Sate na gorącym półmisku",
     "group": "mains"
   },
   {
@@ -599,7 +599,7 @@ window.MORI_MENU = [
         "price": "42,00 zł"
       }
     ],
-    "filterLabel": "Phở Trộn",
+    "filterLabel": "Dania Phở Trộn wietnamskie",
     "group": "mains"
   },
   {
@@ -625,7 +625,7 @@ window.MORI_MENU = [
         "price": "40,00 zł"
       }
     ],
-    "filterLabel": "Luk Lak",
+    "filterLabel": "Dania w sosie Luk Lak",
     "group": "mains"
   },
   {
@@ -700,7 +700,7 @@ window.MORI_MENU = [
         "price": "42,00 zł"
       }
     ],
-    "filterLabel": "Wok bez sosu",
+    "filterLabel": "Dania bez sosu — skomponuj własne danie z woka",
     "group": "wok"
   },
   {
@@ -751,7 +751,7 @@ window.MORI_MENU = [
       }
     ],
     "note": "Sosy do wyboru: słodko-kwaśny · słodko-pikantny · z warzywami · po seczuańsku · pikantny · w 5 smakach · ananasowy · z czarnym pieprzem · czosnkowy.",
-    "filterLabel": "Wok z sosem",
+    "filterLabel": "Potrawy z sosem — skomponuj własne danie z woka",
     "group": "wok"
   },
   {
@@ -836,7 +836,7 @@ window.MORI_MENU = [
         "detail": "Mrożona kawa z dużą ilością skondensowanego mleka."
       }
     ],
-    "filterLabel": "Herbaty i kawa",
+    "filterLabel": "Herbaty i kawa wietnamska",
     "group": "drinks"
   },
   {
