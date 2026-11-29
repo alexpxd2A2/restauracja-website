@@ -23,11 +23,11 @@ function renderMenu(){
   const data=window.MORI_MENU||[];
   if(!Array.isArray(data)||!data.length){count.textContent='Pełne menu jest dostępne poniżej.';return;}
   const visible=data.filter(card=>{
-    const byCategory=activeFilter==='all'||card.category===activeFilter;
+    const byCategory=activeFilter==='all'||(activeFilter.startsWith('group:')?card.group===activeFilter.slice(6):card.category===activeFilter);
     const text=[card.title,card.subtitle,card.description,card.note,...card.items.flatMap(item=>[item.name,item.price,item.detail])].join(' ').toLocaleLowerCase('pl');
     return byCategory&&(!query||text.includes(query));
   });
-  const rendered=visible.map(card=>`<article class="menu-panel" data-category="${escapeHTML(card.category)}">
+  const rendered=visible.map(card=>`<article class="menu-panel" data-category="${escapeHTML(card.category)}" data-group="${escapeHTML(card.group)}">
     <header class="menu-panel-head"><div><span>${escapeHTML(card.subtitle||'')}</span><h3>${escapeHTML(card.title)}</h3></div><i>TC</i></header>
     ${card.description?`<p class="menu-panel-description">${escapeHTML(card.description)}</p>`:''}
     <ul class="menu-options">${card.items.map(item=>`<li><div><span>${escapeHTML(item.name)}</span>${item.detail?`<small>${escapeHTML(item.detail)}</small>`:''}</div><b>${escapeHTML(item.price)}</b></li>`).join('')}</ul>
