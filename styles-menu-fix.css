@@ -125,3 +125,39 @@
  #menu .menu-catalog{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
  #menu .menu-column{gap:12px!important}
 }
+
+/* One horizontal strip containing every category and subcategory from the source menu */
+#menu .menu-tabs{
+ display:flex!important;
+ flex-wrap:nowrap!important;
+ gap:8px!important;
+ align-items:center!important;
+ width:100%!important;
+ max-width:100%!important;
+ overflow-x:auto!important;
+ overflow-y:hidden!important;
+ white-space:nowrap!important;
+ padding:2px 2px 12px!important;
+ margin:0 0 30px!important;
+ scroll-behavior:smooth!important;
+ scrollbar-width:thin!important;
+ scrollbar-color:#d7794d #292720!important;
+ -webkit-overflow-scrolling:touch!important;
+}
+#menu .menu-tab{
+ display:inline-flex!important;
+ flex:0 0 auto!important;
+ white-space:nowrap!important;
+ min-height:40px!important;
+ padding:10px 14px!important;
+ font-size:9px!important;
+ line-height:1.2!important;
+ scroll-snap-align:start!important;
+}
+#menu .menu-tabs::-webkit-scrollbar{height:5px}
+#menu .menu-tabs::-webkit-scrollbar-track{background:#292720}
+#menu .menu-tabs::-webkit-scrollbar-thumb{background:#d7794d;border-radius:10px}
+@media(max-width:760px){
+ #menu .menu-tabs{scroll-snap-type:x proximity!important;gap:7px!important}
+ #menu .menu-tab{padding:10px 12px!important}
+}
