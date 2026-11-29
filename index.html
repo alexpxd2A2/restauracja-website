@@ -91,199 +91,174 @@
           <label class="menu-search"><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Szukaj dania lub składnika…" autocomplete="off"><kbd>/</kbd></label>
           <div class="menu-count" id="menu-count" aria-live="polite"></div>
         </div>
-        <div class="menu-tabs" role="group" aria-label="Wszystkie sekcje menu">
-          <button class="menu-tab is-active" type="button" data-filter="all" aria-pressed="true" title="Całe menu">Całe menu</button>
-          <button class="menu-tab" type="button" data-filter="group:starters" aria-pressed="false" title="Pokaż wszystkie przystawki">Przystawki</button>
-          <button class="menu-tab" type="button" data-filter="wiosenne-roladki" aria-pressed="false" title="Wiosenne roladki (2 szt.)">Wiosenne roladki (2 szt.)</button>
-          <button class="menu-tab" type="button" data-filter="przekaski-desery" aria-pressed="false" title="Przekąski i desery">Przekąski i desery</button>
-          <button class="menu-tab" type="button" data-filter="krewetki-kalmary" aria-pressed="false" title="Krewetki i kalmary">Krewetki i kalmary</button>
-          <button class="menu-tab" type="button" data-filter="uczta-drobiowa" aria-pressed="false" title="Uczta drobiowa">Uczta drobiowa</button>
-          <button class="menu-tab" type="button" data-filter="group:soups" aria-pressed="false" title="Pokaż wszystkie zupy i ramen">Zupa</button>
-          <button class="menu-tab" type="button" data-filter="zupa-tom-yum" aria-pressed="false" title="Zupa Tom Yum">Zupa Tom Yum</button>
-          <button class="menu-tab" type="button" data-filter="zupa-ramen-miso" aria-pressed="false" title="Zupa Ramen Miso">Zupa Ramen Miso</button>
-          <button class="menu-tab" type="button" data-filter="zupa-tom-kha-kai" aria-pressed="false" title="Zupa Tom Kha Kai">Zupa Tom Kha Kai</button>
-          <button class="menu-tab" type="button" data-filter="zupa-pho-duza" aria-pressed="false" title="Zupa Phở (duża)">Zupa Phở (duża)</button>
-          <button class="menu-tab" type="button" data-filter="udon" aria-pressed="false" title="Udon">Udon</button>
-          <button class="menu-tab" type="button" data-filter="ramen-shio-shoyu" aria-pressed="false" title="Ramen Shio i Shoyu">Ramen Shio i Shoyu</button>
-          <button class="menu-tab" type="button" data-filter="zupa-ramen-laksa" aria-pressed="false" title="Zupa Ramen Laksa">Zupa Ramen Laksa</button>
-          <button class="menu-tab" type="button" data-filter="group:mains" aria-pressed="false" title="Pokaż wszystkie dania główne">Dania główne</button>
-          <button class="menu-tab" type="button" data-filter="salatka-bun" aria-pressed="false" title="Sałatka z makaronem Bún">Sałatka z makaronem Bún</button>
-          <button class="menu-tab" type="button" data-filter="pad-thai" aria-pressed="false" title="Pad Thai">Pad Thai</button>
-          <button class="menu-tab" type="button" data-filter="thai-basil" aria-pressed="false" title="Thai Basil">Thai Basil</button>
-          <button class="menu-tab" type="button" data-filter="hoi-sin" aria-pressed="false" title="Hoi Sin na gorącym półmisku">Hoi Sin na gorącym półmisku</button>
-          <button class="menu-tab" type="button" data-filter="thai-curry" aria-pressed="false" title="Thai Curry do wyboru">Thai Curry do wyboru</button>
-          <button class="menu-tab" type="button" data-filter="thai-nut" aria-pressed="false" title="Thai Nut">Thai Nut</button>
-          <button class="menu-tab" type="button" data-filter="teriyaki" aria-pressed="false" title="Dania w sosie Teriyaki">Dania w sosie Teriyaki</button>
-          <button class="menu-tab" type="button" data-filter="ostre-sate" aria-pressed="false" title="Ostre Sate na gorącym półmisku">Ostre Sate na gorącym półmisku</button>
-          <button class="menu-tab" type="button" data-filter="pho-tron" aria-pressed="false" title="Dania Phở Trộn wietnamskie">Dania Phở Trộn wietnamskie</button>
-          <button class="menu-tab" type="button" data-filter="luk-lak" aria-pressed="false" title="Dania w sosie Luk Lak">Dania w sosie Luk Lak</button>
-          <button class="menu-tab" type="button" data-filter="dodatki" aria-pressed="false" title="Dodatki">Dodatki</button>
-          <button class="menu-tab" type="button" data-filter="group:wok" aria-pressed="false" title="Pokaż wszystkie dania z woka">Dania z woka</button>
-          <button class="menu-tab" type="button" data-filter="wok-bez-sosu" aria-pressed="false" title="Dania bez sosu — skomponuj własne danie z woka">Dania bez sosu — skomponuj własne danie z woka</button>
-          <button class="menu-tab" type="button" data-filter="wok-z-sosem" aria-pressed="false" title="Potrawy z sosem — skomponuj własne danie z woka">Potrawy z sosem — skomponuj własne danie z woka</button>
-          <button class="menu-tab" type="button" data-filter="group:drinks" aria-pressed="false" title="Pokaż wszystkie napoje">Napoje</button>
-          <button class="menu-tab" type="button" data-filter="napoje-zimne" aria-pressed="false" title="Napoje zimne">Napoje zimne</button>
-          <button class="menu-tab" type="button" data-filter="herbaty-kawa" aria-pressed="false" title="Herbaty i kawa wietnamska">Herbaty i kawa wietnamska</button>
-          <button class="menu-tab" type="button" data-filter="lemoniady" aria-pressed="false" title="Lemoniady">Lemoniady</button>
+        <div class="menu-tabs" role="group" aria-label="Główne działy menu">
+          <button class="menu-tab is-active" type="button" data-filter="all" aria-pressed="true">Całe menu</button>
+          <button class="menu-tab" type="button" data-filter="group:przystawki" aria-pressed="false">PRZYSTAWKI</button>
+          <button class="menu-tab" type="button" data-filter="group:przekaski" aria-pressed="false">PRZEKĄSKI I DESERY</button>
+          <button class="menu-tab" type="button" data-filter="group:zupa" aria-pressed="false">ZUPA</button>
+          <button class="menu-tab" type="button" data-filter="group:dania-glowne" aria-pressed="false">Dania główne</button>
+          <button class="menu-tab" type="button" data-filter="group:dodatki" aria-pressed="false">DODATKI</button>
+          <button class="menu-tab" type="button" data-filter="group:napoje-zimne" aria-pressed="false">NAPOJE ZIMNE</button>
+          <button class="menu-tab" type="button" data-filter="group:napoje" aria-pressed="false">NAPOJE</button>
         </div>
         <div class="menu-catalog" id="menu-catalog">
-<div class="menu-column"><article class="menu-panel" data-category="wiosenne-roladki" data-group="starters">
+<div class="menu-column"><article class="menu-panel" data-category="wiosenne-roladki" data-group="przystawki">
 <header class="menu-panel-head"><div><span>Przystawki</span><h3>Wiosenne roladki (2 szt.)</h3></div><i>森</i></header>
 <p class="menu-panel-description">Świeży ogórek, sałata, kolendra, prażona cebula, makaron Bún i sos rybny.</p>
 <ul class="menu-options"><li><div><span>Z tofu / z kurczakiem</span></div><b>17,00 zł</b></li><li><div><span>Z wołowiną / z krewetkami</span></div><b>20,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="przekaski-desery" data-group="starters">
+<article class="menu-panel" data-category="przekaski-desery" data-group="przekaski">
 <header class="menu-panel-head"><div><span>Przystawki</span><h3>Przekąski i desery</h3></div><i>森</i></header>
 
 <ul class="menu-options"><li><div><span>Sajgonki z mięsem (2 szt.)</span></div><b>14,00 zł</b></li><li><div><span>Sajgonki z warzywami (2 szt.)</span></div><b>13,00 zł</b></li><li><div><span>Sajgonki z mięsem (3 szt.) z ryżem</span></div><b>22,00 zł</b></li><li><div><span>Sajgonki z mięsem (3 szt.) z frytkami</span></div><b>27,00 zł</b></li><li><div><span>Pierożki HACAO gotowane</span></div><b>23,00 zł</b></li><li><div><span>Frytki</span></div><b>15,00 zł</b></li><li><div><span>Chipsy krewetkowe</span></div><b>6,00 zł</b></li><li><div><span>Owoce w cieście (ananas / banan)</span></div><b>14,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="krewetki-kalmary" data-group="starters">
+<article class="menu-panel" data-category="krewetki-kalmary" data-group="przekaski">
 <header class="menu-panel-head"><div><span>Przystawki</span><h3>Krewetki i kalmary</h3></div><i>森</i></header>
 
 <ul class="menu-options"><li><div><span>Krewetki chrupiące (3 szt.)</span></div><b>18,00 zł</b></li><li><div><span>Krewetki chrupiące z ryżem i surówką</span></div><b>40,00 zł</b></li><li><div><span>Krewetki / kalmary królewskie maślano-czosnkowe</span></div><b>40,00 zł</b></li><li><div><span>Krewetki z sosem chilli</span></div><b>40,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="uczta-drobiowa" data-group="starters">
+<article class="menu-panel" data-category="uczta-drobiowa" data-group="przekaski">
 <header class="menu-panel-head"><div><span>Podawane z ryżem i surówką</span><h3>Uczta drobiowa</h3></div><i>森</i></header>
 
 <ul class="menu-options"><li><div><span>Kurczak w cieście kokosowym</span></div><b>30,00 zł</b></li><li><div><span>Kurczak chrupiący</span></div><b>30,00 zł</b></li><li><div><span>Kurczak po malajsku</span></div><b>31,00 zł</b></li><li><div><span>Kurczak cesarzowej</span></div><b>32,00 zł</b></li><li><div><span>Kurczak cesarza</span></div><b>32,00 zł</b></li><li><div><span>Kurczak RED DRAGON</span></div><b>32,00 zł</b></li><li><div><span>Kurczak po tajsku</span></div><b>32,00 zł</b></li><li><div><span>Kurczak po wietnamsku</span></div><b>31,00 zł</b></li><li><div><span>Udko z kurczaka po wietnamsku</span></div><b>35,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="zupa-tom-yum" data-group="soups">
+<article class="menu-panel" data-category="zupa-tom-yum" data-group="zupa">
 <header class="menu-panel-head"><div><span>Zupy</span><h3>Zupa Tom Yum</h3></div><i>森</i></header>
 <p class="menu-panel-description">Świeże warzywa, smak pikantno-kwaśny i zioła.</p>
 <ul class="menu-options"><li><div><span>Z kurczakiem / z tofu</span></div><b>21,00 zł</b></li><li><div><span>Z krewetkami</span></div><b>23,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="zupa-ramen-miso" data-group="soups">
+<article class="menu-panel" data-category="zupa-ramen-miso" data-group="zupa">
 <header class="menu-panel-head"><div><span>Zupy · Ramen</span><h3>Zupa Ramen Miso</h3></div><i>森</i></header>
 <p class="menu-panel-description">Tofu, grzyby Shimeji, kapusta pak choy, algi, jajko, makaron ramen i ciemna pasta miso z fermentowanej soi.</p>
 <ul class="menu-options"><li><div><span>Z tofu</span></div><b>37,00 zł</b></li><li><div><span>Z kurczakiem</span></div><b>39,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>42,00 zł</b></li><li><div><span>Z krewetkami</span></div><b>43,00 zł</b></li><li><div><span>Z kaczką</span></div><b>43,00 zł</b></li><li><div><span>Z łososiem</span></div><b>47,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="zupa-tom-kha-kai" data-group="soups">
+<article class="menu-panel" data-category="zupa-tom-kha-kai" data-group="zupa">
 <header class="menu-panel-head"><div><span>Zupy</span><h3>Zupa Tom Kha Kai</h3></div><i>森</i></header>
 <p class="menu-panel-description">Z mlekiem kokosowym, świeżymi warzywami i ziołami.</p>
 <ul class="menu-options"><li><div><span>Z kurczakiem / z tofu</span></div><b>21,00 zł</b></li><li><div><span>Z krewetkami</span></div><b>23,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="zupa-pho-duza" data-group="soups">
+<article class="menu-panel" data-category="zupa-pho-duza" data-group="zupa">
 <header class="menu-panel-head"><div><span>Zupy</span><h3>Zupa Phở (duża)</h3></div><i>森</i></header>
 <p class="menu-panel-description">Z makaronem ryżowym, dymką i kiełkami.</p>
 <ul class="menu-options"><li><div><span>Z tofu / z kurczakiem</span></div><b>32,00 zł</b></li><li><div><span>Z wołowiną gotowaną</span></div><b>34,00 zł</b></li><li><div><span>Z wołowiną smażoną</span></div><b>35,00 zł</b></li><li><div><span>Z pierożkami Won-Ton</span></div><b>30,00 zł</b></li><li><div><span>Z krewetkami</span></div><b>39,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="udon" data-group="soups">
+<article class="menu-panel" data-category="udon" data-group="zupa">
 <header class="menu-panel-head"><div><span>Makarony</span><h3>Udon</h3></div><i>森</i></header>
 <p class="menu-panel-description">Grzyby shiitake, szczypior, czerwona cebula, pak choi, marynowana rzodkiew i sezam.</p>
 <ul class="menu-options"><li><div><span>Z kurczakiem w panko</span></div><b>42,00 zł</b></li><li><div><span>Z wołowiną z woka</span></div><b>44,00 zł</b></li><li><div><span>Z krewetkami w panko</span></div><b>55,00 zł</b></li><li><div><span>Z kaczką chrupiącą</span></div><b>47,00 zł</b></li><li><div><span>Z tofu gotowanym</span></div><b>40,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="ramen-shio-shoyu" data-group="soups">
+<article class="menu-panel" data-category="ramen-shio-shoyu" data-group="zupa">
 <header class="menu-panel-head"><div><span>Ramen</span><h3>Ramen Shio i Shoyu</h3></div><i>森</i></header>
 
 <ul class="menu-options"><li><div><span>Ramen Shio z kurczakiem</span><small>Tare shio, olej krewetkowy, jajko, kukurydza, szczypior, czerwona cebula, kiełki mung, pak choi, nori i sezam.</small></div><b>47,00 zł</b></li><li><div><span>Ramen Shoyu z boczkiem</span><small>Tare shoyu, olej czosnkowy, bambus, jajko, szczypior, czerwona cebula, kiełki mung, pak choi, nori i sezam.</small></div><b>47,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="zupa-ramen-laksa" data-group="soups">
+<article class="menu-panel" data-category="zupa-ramen-laksa" data-group="zupa">
 <header class="menu-panel-head"><div><span>Zupy · Ramen</span><h3>Zupa Ramen Laksa</h3></div><i>森</i></header>
 <p class="menu-panel-description">Mleko kokosowe, tofu, algi, kapusta pak choy, nori, jajko, świeże zioła, kiełki i makaron ramen.</p>
 <ul class="menu-options"><li><div><span>Z tofu</span></div><b>37,00 zł</b></li><li><div><span>Z kurczakiem</span></div><b>39,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>42,00 zł</b></li><li><div><span>Z krewetkami</span></div><b>43,00 zł</b></li><li><div><span>Z kaczką</span></div><b>43,00 zł</b></li><li><div><span>Z łososiem</span></div><b>47,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="salatka-bun" data-group="mains">
+<article class="menu-panel" data-category="salatka-bun" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Dania główne</span><h3>Sałatka z makaronem Bún</h3></div><i>森</i></header>
 <p class="menu-panel-description">Makaron ryżowy Bún lub udon, papryka, sałata i ogórek.</p>
 <ul class="menu-options"><li><div><span>Z sajgonkami / z tofu</span></div><b>32,00 zł</b></li><li><div><span>Z kurczakiem</span></div><b>35,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>40,00 zł</b></li><li><div><span>Z kaczką</span></div><b>42,00 zł</b></li><li><div><span>Z krewetkami</span></div><b>42,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="pad-thai" data-group="mains">
+<article class="menu-panel" data-category="pad-thai" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Dania główne</span><h3>Pad Thai</h3></div><i>森</i></header>
 <p class="menu-panel-description">Makaron ryżowy smażony, jajko, kiełki i sos tamaryndowy.</p>
 <ul class="menu-options"><li><div><span>Z warzywami / z tofu</span></div><b>32,00 zł</b></li><li><div><span>Z kurczakiem / z wieprzowiną</span></div><b>34,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>39,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>41,00 zł</b></li><li><div><span>Z kalmarami</span></div><b>35,00 zł</b></li><li><div><span>Z kaczką / z krewetkami</span></div><b>40,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="thai-basil" data-group="mains">
+<article class="menu-panel" data-category="thai-basil" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Dania główne</span><h3>Thai Basil</h3></div><i>森</i></header>
 <p class="menu-panel-description">W sosie tajskim, ze świeżymi warzywami i bazylią, podawane z ryżem i surówką.</p>
 <ul class="menu-options"><li><div><span>Z warzywami / z tofu</span></div><b>29,00 zł</b></li><li><div><span>Z kurczakiem / z wieprzowiną</span></div><b>32,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>39,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>41,00 zł</b></li><li><div><span>Z kalmarami / z mintajem</span></div><b>35,00 zł</b></li><li><div><span>Z kaczką / z krewetkami</span></div><b>42,00 zł</b></li></ul>
 
 </article></div>
-<div class="menu-column"><article class="menu-panel" data-category="hoi-sin" data-group="mains">
+<div class="menu-column"><article class="menu-panel" data-category="hoi-sin" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Dania główne</span><h3>Hoi Sin na gorącym półmisku</h3></div><i>森</i></header>
 <p class="menu-panel-description">Świeże warzywa smażone w sosie hoi sin, podawane z ryżem i surówką.</p>
 <ul class="menu-options"><li><div><span>Z tofu</span></div><b>32,00 zł</b></li><li><div><span>Z kurczakiem / z wieprzowiną</span></div><b>34,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>40,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>41,00 zł</b></li><li><div><span>Z kalmarami</span></div><b>36,00 zł</b></li><li><div><span>Z kaczką / z krewetkami</span></div><b>42,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="thai-curry" data-group="mains">
+<article class="menu-panel" data-category="thai-curry" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Zielone · Czerwone · Mussaman · Żółte</span><h3>Thai Curry do wyboru</h3></div><i>森</i></header>
 <p class="menu-panel-description">Świeże warzywa, mleko kokosowe, curry i zioła. Podawane z ryżem.</p>
 <ul class="menu-options"><li><div><span>Z tofu</span></div><b>31,00 zł</b></li><li><div><span>Z kurczakiem / z wieprzowiną</span></div><b>33,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>39,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>40,00 zł</b></li><li><div><span>Z kaczką / z krewetkami</span></div><b>40,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="thai-nut" data-group="mains">
+<article class="menu-panel" data-category="thai-nut" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Dania główne</span><h3>Thai Nut</h3></div><i>森</i></header>
 <p class="menu-panel-description">W sosie tajskim, ze świeżymi warzywami i orzechami nerkowca. Podawane z ryżem.</p>
 <ul class="menu-options"><li><div><span>Z warzywami / z tofu</span></div><b>30,00 zł</b></li><li><div><span>Z kurczakiem / z wieprzowiną</span></div><b>32,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>39,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>40,00 zł</b></li><li><div><span>Z kalmarami / z mintajem</span></div><b>35,00 zł</b></li><li><div><span>Z kaczką / z krewetkami</span></div><b>40,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="teriyaki" data-group="mains">
+<article class="menu-panel" data-category="teriyaki" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Dania główne</span><h3>Dania w sosie Teriyaki</h3></div><i>森</i></header>
 <p class="menu-panel-description">W sosie Teriyaki z warzywami, podawane z ryżem i surówką.</p>
 <ul class="menu-options"><li><div><span>Z tofu</span></div><b>31,00 zł</b></li><li><div><span>Z kurczakiem / z wieprzowiną</span></div><b>33,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>39,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>41,00 zł</b></li><li><div><span>Z kaczką / z krewetkami</span></div><b>40,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="ostre-sate" data-group="mains">
+<article class="menu-panel" data-category="ostre-sate" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Dania główne</span><h3>Ostre Sate na gorącym półmisku</h3></div><i>森</i></header>
 <p class="menu-panel-description">Świeże warzywa smażone w ostrym, pikantnym sosie Sate. Podawane z ryżem i surówką.</p>
 <ul class="menu-options"><li><div><span>Z tofu</span></div><b>32,00 zł</b></li><li><div><span>Z kurczakiem / z wieprzowiną</span></div><b>34,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>39,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>41,00 zł</b></li><li><div><span>Z kalmarami</span></div><b>36,00 zł</b></li><li><div><span>Z kaczką / z krewetkami</span></div><b>40,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="pho-tron" data-group="mains">
+<article class="menu-panel" data-category="pho-tron" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Dania główne</span><h3>Dania Phở Trộn wietnamskie</h3></div><i>森</i></header>
 <p class="menu-panel-description">Makaron ryżowy lub makaron Mi ramen, gotowany ze świeżymi warzywami w sosie.</p>
 <ul class="menu-options"><li><div><span>Z tofu</span></div><b>30,00 zł</b></li><li><div><span>Z kurczakiem / z wieprzowiną</span></div><b>32,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>39,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>40,00 zł</b></li><li><div><span>Z kaczką / z krewetkami</span></div><b>42,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="luk-lak" data-group="mains">
+<article class="menu-panel" data-category="luk-lak" data-group="dania-glowne">
 <header class="menu-panel-head"><div><span>Na gorącym półmisku</span><h3>Dania w sosie Luk Lak</h3></div><i>森</i></header>
 <p class="menu-panel-description">W sosie wietnamskim z warzywami, podawane z ryżem i surówką.</p>
 <ul class="menu-options"><li><div><span>Z tofu</span></div><b>33,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>42,00 zł</b></li><li><div><span>Z kurczakiem</span></div><b>35,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>40,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="dodatki" data-group="mains">
+<article class="menu-panel" data-category="dodatki" data-group="dodatki">
 <header class="menu-panel-head"><div><span>Do dań</span><h3>Dodatki</h3></div><i>森</i></header>
 
 <ul class="menu-options"><li><div><span>Sos łagodny</span></div><b>2,00 zł</b></li><li><div><span>Sos pikantny</span></div><b>2,00 zł</b></li><li><div><span>Czosnek z chili</span></div><b>5,00 zł</b></li><li><div><span>Sos majonezowy</span></div><b>5,00 zł</b></li><li><div><span>Ryż biały</span></div><b>6,00 zł</b></li><li><div><span>Surówka</span></div><b>6,00 zł</b></li><li><div><span>Pałeczki</span></div><b>2,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="wok-bez-sosu" data-group="wok">
+<article class="menu-panel" data-category="wok-bez-sosu" data-group="dodatki">
 <header class="menu-panel-head"><div><span>Własny wok</span><h3>Dania bez sosu — skomponuj własne danie z woka</h3></div><i>森</i></header>
 <p class="menu-panel-description">Do wyboru: ryż smażony, makaron sojowy, makaron ryżowy wstążki, makaron chiński pszenny lub udon (gruby makaron pszenny).</p>
 <ul class="menu-options"><li><div><span>Z warzywami / z tofu</span></div><b>29,00 zł</b></li><li><div><span>Z kurczakiem / z wieprzowiną</span></div><b>32,00 zł</b></li><li><div><span>Z udkiem kurczaka</span></div><b>35,00 zł</b></li><li><div><span>Z wołowiną</span></div><b>39,00 zł</b></li><li><div><span>Z cielęciną</span></div><b>40,00 zł</b></li><li><div><span>Z kalmarami</span></div><b>35,00 zł</b></li><li><div><span>Z kaczką / z krewetkami</span></div><b>42,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="wok-z-sosem" data-group="wok">
+<article class="menu-panel" data-category="wok-z-sosem" data-group="dodatki">
 <header class="menu-panel-head"><div><span>Własny wok · Podawane z ryżem i surówką</span><h3>Potrawy z sosem — skomponuj własne danie z woka</h3></div><i>森</i></header>
 <p class="menu-panel-description">Wybierz główny składnik, a następnie jeden z sosów dostępnych w menu.</p>
 <ul class="menu-options"><li><div><span>Tofu</span></div><b>28,00 zł</b></li><li><div><span>Kurczak</span></div><b>32,00 zł</b></li><li><div><span>Udko kurczaka</span></div><b>35,00 zł</b></li><li><div><span>Wieprzowina</span></div><b>32,00 zł</b></li><li><div><span>Wołowina</span></div><b>39,00 zł</b></li><li><div><span>Cielęcina</span></div><b>39,00 zł</b></li><li><div><span>Mintaj</span></div><b>33,00 zł</b></li><li><div><span>Kalmary</span></div><b>33,00 zł</b></li><li><div><span>Kaczka</span></div><b>42,00 zł</b></li><li><div><span>Krewetki</span></div><b>42,00 zł</b></li></ul>
 <p class="menu-panel-note">Sosy do wyboru: słodko-kwaśny · słodko-pikantny · z warzywami · po seczuańsku · pikantny · w 5 smakach · ananasowy · z czarnym pieprzem · czosnkowy.</p>
 </article>
-<article class="menu-panel" data-category="napoje-zimne" data-group="drinks">
+<article class="menu-panel" data-category="napoje-zimne" data-group="napoje-zimne">
 <header class="menu-panel-head"><div><span>Napoje</span><h3>Napoje zimne</h3></div><i>森</i></header>
 
 <ul class="menu-options"><li><div><span>Cola-Cola / Pepsi / Fanta 0,3 l</span></div><b>6,00 zł</b></li><li><div><span>Cola-Cola / Pepsi 0,5 l</span></div><b>10,00 zł</b></li><li><div><span>Fanta / Lipton 0,5 l</span></div><b>10,00 zł</b></li><li><div><span>Coca-Cola 1 l</span></div><b>15,00 zł</b></li><li><div><span>Woda 0,5 l</span></div><b>6,00 zł</b></li><li><div><span>Sok Tymbark 250 ml</span></div><b>6,00 zł</b></li><li><div><span>Napoje azjatyckie 0,3 l</span></div><b>7,00 zł</b></li><li><div><span>Napoje aloesowe 0,5 l</span></div><b>12,00 zł</b></li><li><div><span>Piwo 0,5 l</span></div><b>14,00 zł</b></li><li><div><span>Piwo wietnamskie / tajskie</span></div><b>15,00 zł</b></li><li><div><span>Fuze Tea 0,5 l</span></div><b>10,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="herbaty-kawa" data-group="drinks">
+<article class="menu-panel" data-category="herbaty-kawa" data-group="napoje">
 <header class="menu-panel-head"><div><span>Napoje</span><h3>Herbaty i kawa wietnamska</h3></div><i>森</i></header>
 
 <ul class="menu-options"><li><div><span>Herbata zielona</span></div><b>10,00 zł</b></li><li><div><span>Herbata cytrusowo-imbirowa</span></div><b>15,00 zł</b></li><li><div><span>Cà Phê Nâu</span><small>Kawa brązowa, czyli kawa ze skondensowanym mlekiem.</small></div><b>16,00 zł</b></li><li><div><span>Cà Phê Cốt Dừa</span><small>Orzeźwiająca kawa z mleczkiem kokosowym.</small></div><b>20,00 zł</b></li><li><div><span>Cà Phê Bạc Xỉu</span><small>Mrożona kawa z dużą ilością skondensowanego mleka.</small></div><b>18,00 zł</b></li></ul>
 
 </article>
-<article class="menu-panel" data-category="lemoniady" data-group="drinks">
+<article class="menu-panel" data-category="lemoniady" data-group="napoje">
 <header class="menu-panel-head"><div><span>Napoje</span><h3>Lemoniady</h3></div><i>森</i></header>
 
 <ul class="menu-options"><li><div><span>Lemoniada cytrynowa</span></div><b>15,00 zł</b></li><li><div><span>Lemoniada brzoskwiniowo-pomarańczowa z trawą cytrynową</span></div><b>20,00 zł</b></li><li><div><span>Lemoniada mango</span></div><b>16,00 zł</b></li><li><div><span>Lemoniada liczi</span></div><b>16,00 zł</b></li><li><div><span>Lemoniada marakuja</span></div><b>16,00 zł</b></li><li><div><span>Lemoniada kumkwat</span></div><b>18,00 zł</b></li><li><div><span>Lemoniada malinowa</span></div><b>16,00 zł</b></li></ul>
