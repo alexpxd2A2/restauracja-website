@@ -1,4 +1,4 @@
-/* Menu źródłowe. Zdjęcia dań pochodzą z oficjalnej strony i karty Uber Eats Thai Curry Asian Flavors. */
+/* Menu źródłowe. Zdjęcia dań pochodzą z oficjalnej strony Thai Curry Asian Flavors. */
 window.MORI_MENU = [
   {
     "category": "wiosenne-roladki",
@@ -82,7 +82,9 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Krewetki i kalmary",
-    "group": "przekaski"
+    "group": "przekaski",
+    "image": "https://statics.pancake.vn/web-media/6e/72/c1/97/25a3cfdb9b2130c569f67fa30d7f8a303026f7956ef2151ed92b41fa-w%3A4695-h%3A4000-l%3A4177947-t%3Aimage/jpeg.jpg",
+    "imageAlt": "Chrupiące krewetki z ryżem i surówką — fotografia z oficjalnej strony Thai Curry Asian Flavors"
   },
   {
     "category": "uczta-drobiowa",
@@ -145,7 +147,9 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Zupa Tom Yum",
-    "group": "zupa"
+    "group": "zupa",
+    "image": "https://statics.pancake.vn/web-media/b2/10/c6/3c/31a84ab5367d765569053cb06abfc18cde3475ffa2cb0de7f9eea2e8-w%3A2048-h%3A1365-l%3A141585-t%3Aimage/jpeg.jpg",
+    "imageAlt": "Pikantna zupa Tom Yum z krewetkami — fotografia z oficjalnej strony Thai Curry Asian Flavors"
   },
   {
     "category": "zupa-ramen-miso",
@@ -374,7 +378,9 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Pad Thai",
-    "group": "dania-glowne"
+    "group": "dania-glowne",
+    "image": "https://statics.pancake.vn/web-media/fa/32/e5/a3/1353cbb99f5b3afdde3c75125a25bcfa7e699b118c3262e0ac797580-w%3A4894-h%3A4000-l%3A5152439-t%3Aimage/jpeg.jpg",
+    "imageAlt": "Pad Thai z kurczakiem i warzywami — fotografia z oficjalnej strony Thai Curry Asian Flavors"
   },
   {
     "category": "thai-basil",
@@ -408,9 +414,7 @@ window.MORI_MENU = [
       }
     ],
     "filterLabel": "Thai Basil",
-    "group": "dania-glowne",
-    "image": "https://tb-static.uber.com/prod/image-proc/processed_images/284d7a3467cf1eb6c6f4458bf87a3441/70aa2a4db7f990373ca9c376323e3dea.jpeg",
-    "imageAlt": "Danie stir-fry z mięsem, warzywami i ryżem — zdjęcie z karty Uber Eats restauracji"
+    "group": "dania-glowne"
   },
   {
     "category": "hoi-sin",
@@ -705,7 +709,7 @@ window.MORI_MENU = [
     "filterLabel": "Dania bez sosu — skomponuj własne danie z woka",
     "group": "dodatki",
     "image": "https://statics.pancake.vn/web-media/4d/b1/25/46/a1af09b43051502b7e29d84bdab885f708ecc101caa3ec3526ba9264-w%3A2048-h%3A1365-l%3A176660-t%3Aimage/jpeg.jpg",
-    "imageAlt": "Stir-fry z owocami morza i warzywami — zdjęcie z oficjalnej strony restauracji"
+    "imageAlt": "Stir-fry z owocami morza i warzywami, podawany z ryżem — fotografia z oficjalnej strony restauracji"
   },
   {
     "category": "wok-z-sosem",
